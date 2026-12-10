@@ -118,10 +118,17 @@ def parse_nswepa(raw):
     return out
 
 
-def fetch(url, ua):
-    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/rss+xml, application/xml, text/xml, text/html;q=0.8"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8", errors="replace")
+def fetch(url, ua, tries=2):
+    headers = {"User-Agent": ua, "Accept": "application/rss+xml, application/xml, text/xml, text/html;q=0.8",
+               "Accept-Language": "en-AU,en;q=0.8"}
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=45) as r:
+                return r.read().decode("utf-8", errors="replace")
+        except Exception:
+            if attempt == tries - 1:
+                raise
 
 
 def tag_topics(text):
