@@ -1,25 +1,7 @@
 {
- "generated": "2026-12-10T23:46:11+00:00",
+ "generated": "2026-12-10T23:51:46+00:00",
  "window_days": 7,
  "sources": [
-  {
-   "id": "aicis",
-   "name": "AICIS",
-   "group": "Australian regulators",
-   "home": "https://www.industrialchemicals.gov.au/news-and-notices",
-   "ok": false,
-   "count": 0,
-   "error": "TimeoutError: The read operation timed out"
-  },
-  {
-   "id": "swa",
-   "name": "Safe Work Australia",
-   "group": "Australian regulators",
-   "home": "https://www.safeworkaustralia.gov.au/media-centre",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
-  },
   {
    "id": "fsanz",
    "name": "FSANZ",
@@ -95,6 +77,16 @@
   }
  ],
  "watch_manually": [
+  {
+   "name": "AICIS",
+   "why": "Blocks automated access from cloud servers",
+   "url": "https://www.industrialchemicals.gov.au/news-and-notices"
+  },
+  {
+   "name": "Safe Work Australia",
+   "why": "Blocks automated access from cloud servers",
+   "url": "https://www.safeworkaustralia.gov.au/media-centre"
+  },
   {
    "name": "APVMA",
    "why": "No news feed",
