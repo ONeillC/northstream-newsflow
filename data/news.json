@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:41:27+00:00",
+ "generated": "2026-12-10T23:46:11+00:00",
  "window_days": 7,
  "sources": [
   {
@@ -9,7 +9,7 @@
    "home": "https://www.industrialchemicals.gov.au/news-and-notices",
    "ok": false,
    "count": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "id": "swa",
@@ -18,7 +18,7 @@
    "home": "https://www.safeworkaustralia.gov.au/media-centre",
    "ok": false,
    "count": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "id": "fsanz",
@@ -49,8 +49,9 @@
    "name": "US Chemical Safety Board",
    "group": "Incidents and investigations",
    "home": "https://www.csb.gov/news/",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "count": 2,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "id": "envint",
