@@ -1,0 +1,142 @@
+{
+  "window_days": 7,
+  "user_agent": "NorthstreamNewsflow/1.0 (+https://northstream.com.au/newsflow/)",
+  "filters": {
+    "chemicals": "PFAS|PFCA|PFSA|PFAA|GenX|PFOS|PFOA|PFHxS|perfluoro|polyfluoro|fluorinated|forever chemical|trifluoroacetic|\\bTFA\\b|microplastic|nanoplastic|plastic additive|endocrine|bisphenol|phthalate|flame retardant|PBDE|emerging contaminant|micropollutant|persistent organic|\\bPOPs?\\b|pesticide|herbicide|insecticide|fungicide|glyphosate|neonicotinoid|chlorpyrifos|heavy metal|cadmium|mercury|arsenic|chromium|asbestos|benzene|solvent|hazardous|chemical|contaminat|pollut|toxic|residue|food contact|packaging migration|6PPD|silica|dioxin|PCB",
+    "research": "PFAS|PFCA|PFSA|PFAA|PFECA|GenX|PFOS|PFOA|PFHxS|perfluoro|polyfluoro|fluorinated|trifluoroacetic|\\bTFA\\b|microplastic|nanoplastic|plastic additive|tyre wear|tire wear|6PPD|endocrine|bisphenol|phthalate|flame retardant|PBDE|organophosphate ester|emerging contaminant|micropollutant|persistent organic|persistent, mobile|\\bPMT\\b|pesticide|neonicotinoid|glyphosate|substitution|safer alternative|Australia"
+  },
+  "sources": [
+    {
+      "id": "aicis",
+      "name": "AICIS",
+      "group": "Australian regulators",
+      "type": "rss",
+      "url": "https://www.industrialchemicals.gov.au/news/rss.xml",
+      "home": "https://www.industrialchemicals.gov.au/news-and-notices"
+    },
+    {
+      "id": "swa",
+      "name": "Safe Work Australia",
+      "group": "Australian regulators",
+      "type": "rss",
+      "url": "https://www.safeworkaustralia.gov.au/rss.xml",
+      "home": "https://www.safeworkaustralia.gov.au/media-centre"
+    },
+    {
+      "id": "fsanz",
+      "name": "FSANZ",
+      "group": "Australian regulators",
+      "type": "rss",
+      "url": "https://www.foodstandards.gov.au/news-rss.xml",
+      "home": "https://www.foodstandards.gov.au/news",
+      "filter": "chemicals"
+    },
+    {
+      "id": "nswepa",
+      "name": "NSW EPA",
+      "group": "Australian regulators",
+      "type": "nswepa_html",
+      "url": "https://www.epa.nsw.gov.au/news",
+      "home": "https://www.epa.nsw.gov.au/news"
+    },
+    {
+      "id": "eea",
+      "name": "European Environment Agency",
+      "group": "International regulators",
+      "type": "rss",
+      "url": "https://www.eea.europa.eu/en/newsroom/rss-feeds/eeas-press-releases-rss/rss.xml",
+      "home": "https://www.eea.europa.eu/en/newsroom",
+      "filter": "chemicals"
+    },
+    {
+      "id": "csb",
+      "name": "US Chemical Safety Board",
+      "group": "Incidents and investigations",
+      "type": "rss",
+      "url": "https://www.csb.gov/rss/news.aspx",
+      "home": "https://www.csb.gov/news/"
+    },
+    {
+      "id": "envint",
+      "name": "Environment International",
+      "group": "Research",
+      "type": "rss",
+      "url": "https://rss.sciencedirect.com/publication/science/01604120",
+      "home": "https://www.sciencedirect.com/journal/environment-international",
+      "filter": "research"
+    },
+    {
+      "id": "jhazmat",
+      "name": "Journal of Hazardous Materials",
+      "group": "Research",
+      "type": "rss",
+      "url": "https://rss.sciencedirect.com/publication/science/03043894",
+      "home": "https://www.sciencedirect.com/journal/journal-of-hazardous-materials",
+      "filter": "research"
+    },
+    {
+      "id": "watres",
+      "name": "Water Research",
+      "group": "Research",
+      "type": "rss",
+      "url": "https://rss.sciencedirect.com/publication/science/00431354",
+      "home": "https://www.sciencedirect.com/journal/water-research",
+      "filter": "research"
+    },
+    {
+      "id": "envpol",
+      "name": "Environmental Pollution",
+      "group": "Research",
+      "type": "rss",
+      "url": "https://rss.sciencedirect.com/publication/science/02697491",
+      "home": "https://www.sciencedirect.com/journal/environmental-pollution",
+      "filter": "research"
+    },
+    {
+      "id": "stoten",
+      "name": "Science of the Total Environment",
+      "group": "Research",
+      "type": "rss",
+      "url": "https://rss.sciencedirect.com/publication/science/00489697",
+      "home": "https://www.sciencedirect.com/journal/science-of-the-total-environment",
+      "filter": "research"
+    }
+  ],
+  "watch_manually": [
+    {
+      "name": "APVMA",
+      "why": "No news feed",
+      "url": "https://www.apvma.gov.au/news-and-publications/news"
+    },
+    {
+      "name": "DCCEEW",
+      "why": "No news feed",
+      "url": "https://www.dcceew.gov.au/about/news"
+    },
+    {
+      "name": "EPA Victoria",
+      "why": "No news feed",
+      "url": "https://www.epa.vic.gov.au/about-epa/news-media-and-updates"
+    },
+    {
+      "name": "CSIRO",
+      "why": "No news feed",
+      "url": "https://www.csiro.au/en/news"
+    },
+    {
+      "name": "ECHA",
+      "why": "Blocks automated access",
+      "url": "https://echa.europa.eu/news"
+    },
+    {
+      "name": "US EPA",
+      "why": "Blocks automated access",
+      "url": "https://www.epa.gov/newsreleases"
+    },
+    {
+      "name": "Environmental Science & Technology (ACS)",
+      "why": "Blocks automated access",
+      "url": "https://pubs.acs.org/journal/esthag"
+    }
+  ]
+}
