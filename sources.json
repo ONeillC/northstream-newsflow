@@ -1,6 +1,6 @@
 {
   "window_days": 7,
-  "user_agent": "NorthstreamNewsflow/1.0 (+https://northstream.com.au/newsflow/)",
+  "user_agent": "Mozilla/5.0 (compatible; NorthstreamNewsflow/1.0; +https://northstream.com.au/newsflow/)",
   "filters": {
     "chemicals": "PFAS|PFCA|PFSA|PFAA|GenX|PFOS|PFOA|PFHxS|perfluoro|polyfluoro|fluorinated|forever chemical|trifluoroacetic|\\bTFA\\b|microplastic|nanoplastic|plastic additive|endocrine|bisphenol|phthalate|flame retardant|PBDE|emerging contaminant|micropollutant|persistent organic|\\bPOPs?\\b|pesticide|herbicide|insecticide|fungicide|glyphosate|neonicotinoid|chlorpyrifos|heavy metal|cadmium|mercury|arsenic|chromium|asbestos|benzene|solvent|hazardous|chemical|contaminat|pollut|toxic|residue|food contact|packaging migration|6PPD|silica|dioxin|PCB",
     "research": "PFAS|PFCA|PFSA|PFAA|PFECA|GenX|PFOS|PFOA|PFHxS|perfluoro|polyfluoro|fluorinated|trifluoroacetic|\\bTFA\\b|microplastic|nanoplastic|plastic additive|tyre wear|tire wear|6PPD|endocrine|bisphenol|phthalate|flame retardant|PBDE|organophosphate ester|emerging contaminant|micropollutant|persistent organic|persistent, mobile|\\bPMT\\b|pesticide|neonicotinoid|glyphosate|substitution|safer alternative|Australia"
