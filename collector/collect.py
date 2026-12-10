@@ -176,6 +176,8 @@ def main():
             known = prev_seen.get(src["id"])  # every link this source listed last run
             seen[src["id"]] = sorted(item_id(e["link"]) for e in entries)
             for e in entries:
+                if re.match(r"(Corrigendum|Erratum|Retraction|Expression of concern)", e["title"], re.I):
+                    continue
                 if flt and not re.search(flt, e["title"] + " " + (e["extra"] if src["group"] != "Research" else ""), re.I):
                     continue
                 iid = item_id(e["link"])
