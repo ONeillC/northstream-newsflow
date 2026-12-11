@@ -229,18 +229,8 @@ def main():
         "seen": seen,
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    unchanged = False
-    if out_path.exists():
-        try:
-            old = json.loads(out_path.read_text())
-            strip = lambda d: {k: v for k, v in d.items() if k != "generated"}
-            unchanged = strip(old) == strip(data)
-        except ValueError:
-            pass
-    if unchanged:
-        print("No change since last run; file left as is.")
-    else:
-        out_path.write_text(json.dumps(data, indent=1, ensure_ascii=False))
+    # Always rewrite, so "generated" shows when the sources were last checked.
+    out_path.write_text(json.dumps(data, indent=1, ensure_ascii=False))
     ok = sum(s["ok"] for s in status)
     print(f"{len(ordered)} items from {ok}/{len(status)} sources")
     for s in status:
