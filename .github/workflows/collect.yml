@@ -2,7 +2,7 @@ name: Collect newsflow
 
 on:
   schedule:
-    - cron: "17 * * * *"   # every hour at :17 UTC
+    - cron: "23 * * * *"   # every hour at :23 UTC (re-saved 11 Dec to register the schedule)
   workflow_dispatch: {}      # "Run workflow" button for a manual refresh
 
 permissions:
