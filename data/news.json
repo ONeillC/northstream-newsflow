@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:51:46+00:00",
+ "generated": "2026-12-11T03:37:14+00:00",
  "window_days": 7,
  "sources": [
   {
@@ -31,9 +31,8 @@
    "name": "US Chemical Safety Board",
    "group": "Incidents and investigations",
    "home": "https://www.csb.gov/news/",
-   "ok": false,
-   "count": 2,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "envint",
@@ -41,7 +40,7 @@
    "group": "Research",
    "home": "https://www.sciencedirect.com/journal/environment-international",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "jhazmat",
@@ -73,7 +72,7 @@
    "group": "Research",
    "home": "https://www.sciencedirect.com/journal/science-of-the-total-environment",
    "ok": true,
-   "count": 1
+   "count": 0
   }
  ],
  "watch_manually": [
@@ -183,32 +182,6 @@
    "published": "2026-12-07T02:00:00+00:00",
    "first_seen": "2026-12-10T23:41:27+00:00",
    "topics": []
-  },
-  {
-   "id": "ffafa1636cbf",
-   "title": "Corrigendum to “Levels and determinants of exposure to perfluoroalkyl substances in French pregnant women from the SEPAGES cohort” [Environ. Int. 201 (2025) 109559]",
-   "link": "https://www.sciencedirect.com/science/article/pii/S0160412026005994?dgcid=rss_sd_all",
-   "source": "Environment International",
-   "source_id": "envint",
-   "group": "Research",
-   "published": "2026-12-05T02:00:00+00:00",
-   "first_seen": "2026-12-10T23:41:27+00:00",
-   "topics": [
-    "PFAS"
-   ]
-  },
-  {
-   "id": "0d439789a831",
-   "title": "Corrigendum to “The presence of endocrine disrupting chemicals in sanitary pads: A study done in South Africa” [Sci. Total Environ. 1018 (2026) 181510]",
-   "link": "https://www.sciencedirect.com/science/article/pii/S0048969726009472?dgcid=rss_sd_all",
-   "source": "Science of the Total Environment",
-   "source_id": "stoten",
-   "group": "Research",
-   "published": "2026-12-04T02:00:00+00:00",
-   "first_seen": "2026-12-10T23:41:27+00:00",
-   "topics": [
-    "Endocrine disruptors"
-   ]
   }
  ],
  "seen": {
