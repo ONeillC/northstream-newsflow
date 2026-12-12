@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:57:50+00:00",
+ "generated": "2026-12-12T22:01:16+00:00",
  "window_days": 7,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "group": "Critical incidents",
    "home": "https://news.google.com/",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "id": "gn_au",
@@ -208,37 +208,10 @@
    ]
   },
   {
-   "id": "10b470bafbe9",
-   "title": "Massive Explosion at Serbian Explosives Factory Leaves Hundreds Injured and Triggers Evacuation",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tYXdidVJ6eU9lVm1QQmFzTC1WRUVjYktsemJ0ZFFYNDlRc3puSXcyaUhZdlRQOGhBVkhBUEljNkVtS3p1X0xJOUlkSFZtMFExbFFqWXEyMWpscG1MRE50d3NXSGpic0U2R2ZHTGpR?oc=5",
-   "source": "news.sbs.co.kr",
-   "source_id": "gn_int",
-   "group": "Critical incidents",
-   "published": "2026-12-12T08:06:37+00:00",
-   "first_seen": "2026-12-12T21:57:50+00:00",
-   "topics": [
-    "Incidents"
-   ],
-   "region": "International",
-   "also": [
-    {
-     "source": "WRDW",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbm1ZcnFBdjc1VGMyWXJGZkNqNWlLcHlZMW1ub1cxYWMxTlJ5VXBQU09ORkFCOU9EN1k5OWt4YnctVDBjVmdIYVBxWUtRdEp2Ym1GN3JDTHpCUGp6UVpQdE1vUkMySWJJY0N3OVhTVnBhaXE3UDQtYnJmU2xBRXVBRXZDLTRETW9GaFdiekU0eC1XV2p2WlJpSGxBUmdFYWVFcno5UGV30gG6AUFVX3lxTE5KYmJIU1g0YmEzVnZFX3F1VGNpMkxFMDlneU04cEJpU2RMQWVFT09PenViaGlNVlotT2U4MklpTTMtRmhHYXJudk54TFdnczJmaXY1V0RlM3hPVEN2alZDX3FxSnF4ak1ndVFJR1d2blJQb1hEbWhQUFhqMUgwRjJ3a3daVHJ4d0xaNHJMdURPS1hFd2t4S2NmVG8tQkljZHdpdllpMXViakxuYW1VbFcwVDFMazRDZ3BnQQ?oc=5",
-     "title": "Blast at explosives factory causes fatalities, injures hundreds in Serbia"
-    },
-    {
-     "source": "Al Jazeera",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTC1UcDU0Y2hnRXdxRzdFdGtkbEg1SmQyTURyT1hvN2w3bzRxSmVtbUpQeXc1WXNPRHlEbEhwMXBtNnp4NmRBVEFybHlIbmd6TkNtd1VMVXgzTjVuN3lDZGhRcWtWdV9QMjUtYmwtRktWMklJSXJ3Tk1CcVRfNmhuTEhQNlB0am95RGRWZnZKVFpPdWZjSUhscThSREN1S0xRdFhnak9FdGNqb0dUM3JGZXNPUdIBuAFBVV95cUxNczZnVUdoRXJmV0QxMDRNaWtTX0lCYmV4NldJdEh3b0xIcUk1dHhHT2t6aUdSRXVqSHBUSWZqUlNpY3VHb1BYYVU5bzFpZkpQWGI0aDljWkxyUl9UQnI0MUpGWHdXcjZPclY4cGRRalFMYk15TFRpQ29mcnVTQzFvQ1FWU19LZkNEUzNhUWhxbHNuMWVEbHIxcXhCY0xUUmZ3WHhjbllfYUsyLVhTMXNJUjZ5YTh3elo5?oc=5",
-     "title": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast"
-    }
-   ],
-   "updated": "2026-12-12T18:45:09+00:00"
-  },
-  {
    "id": "bbcc6bb2af58",
    "title": "Mass casualties feared as huge blast rips through Serbian explosives factory",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWHpyTkRrTVZtbU9WUEtjM3gtV3RPRWRsLWIxSFJKT3J4ZEpFeG9PdHhVUlZlVE94TlZqa3JKRnpRSUpFdmJoT1BMSmllRmU2RmdKQ2VyOTFpLXdDMmhONXBXbGh0aFF3Nm1BY1JTMEtLcjl1SjVMN0pZdjdSdTFtc2wwZHlhQXkta0dHSFNNYzVSNWpxUVNCQ3Vn?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "source": "ABC News (Australia)",
    "source_id": "gn_au",
    "group": "Critical incidents",
    "published": "2026-12-12T07:27:14+00:00",
@@ -262,14 +235,14 @@
      "title": "At least 11 killed, more than 1,700 injured after huge blast at explosives factory in Serbia, officials say"
     },
     {
+     "source": "WRDW",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbm1ZcnFBdjc1VGMyWXJGZkNqNWlLcHlZMW1ub1cxYWMxTlJ5VXBQU09ORkFCOU9EN1k5OWt4YnctVDBjVmdIYVBxWUtRdEp2Ym1GN3JDTHpCUGp6UVpQdE1vUkMySWJJY0N3OVhTVnBhaXE3UDQtYnJmU2xBRXVBRXZDLTRETW9GaFdiekU0eC1XV2p2WlJpSGxBUmdFYWVFcno5UGV30gG6AUFVX3lxTE5KYmJIU1g0YmEzVnZFX3F1VGNpMkxFMDlneU04cEJpU2RMQWVFT09PenViaGlNVlotT2U4MklpTTMtRmhHYXJudk54TFdnczJmaXY1V0RlM3hPVEN2alZDX3FxSnF4ak1ndVFJR1d2blJQb1hEbWhQUFhqMUgwRjJ3a3daVHJ4d0xaNHJMdURPS1hFd2t4S2NmVG8tQkljZHdpdllpMXViakxuYW1VbFcwVDFMazRDZ3BnQQ?oc=5",
+     "title": "Blast at explosives factory causes fatalities, injures hundreds in Serbia"
+    },
+    {
      "source": "The Telegraph",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdVdtUVRjVHh0R2lsVlhHQ2praVpMdWV6MVJSVDFpQW1BX3FreTMxOXltbXlqR1I5azFxQ2ZuTmp1bUVJOG9namxHaXVSelNHcnhaN1RXblgxQ1VfMEZjQ2JtRGhsbzFkbldIZE1oMmp5ZEE0emNRSm53OHpCSmNjVHAzSXZzODg2YjdYMS1EcWNCZmwwN0FVR0RPMVpLUldsV1hOaWNhZzRydEhC?oc=5",
      "title": "At least 11 killed and 1,700 injured in Serbian weapons factory blast"
-    },
-    {
-     "source": "CNBC",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTJ2RlJWZDVOT296TEpMVVEyOGs0WFNJSk5LWWp3OVJKSTdWQk5oMEwzcVRWZWxmNnlUcWhzRy1jWm1FX2oySV9Ndzc2UTRvbllLdUJxeW9WMnpBcVNoVWZxbG5PV2NsWFROQVdCRFVxcUZZbXVMeEJDUXJCT3ZwVWpXYUZVQmJzNDl1R0JDVWZRRFdoeDNYUWhaYWtJYk9fQlROTzZn0gGrAUFVX3lxTE03ZkZ5ZjVOdHZmWC01MTRMcUpOdU8xUzMtUDBHbDFiY1l6UWhGU1RPVl9LWWtrTC1Uc2dhbVF4XzFGQ2dfUklLRjRsUkdkYnJzU1FFRURST0E2MnRMZ3hVdW5jaks0M3ZZX2VKZ2pqbE1aR0k3NVdPSGgwZkNCNUdfbmFkV0hKQ0ZaTERJS0dPaHhpZEdleUc2LUJVS1JIUkNfNWdXVnJMWjBtWQ?oc=5",
-     "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700"
     }
    ],
    "updated": "2026-12-12T21:08:28+00:00"
@@ -381,7 +354,7 @@
    "id": "075f0d62794b",
    "title": "Massive Fire Engulfs Warehouse In Moscow",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLUVyeUVqYndFSHFLdVRGWkFfYUU4M2xuNC1hczl3ZkhnWl85YkVuX2tQZGt6ZVhlY2x5eklUT1c0cHJ6YjNQRzBSZnpxUm5IYy1VLXZRQnRtdEttOUF0eFRWdmFjekJ3Snh0Q0NVQnY2cktPS2hLQjljNXhQR0FDZDZSbzPSAYcBQVVfeXFMUGota3AyVElrc0VmTDlPM3ZIN09ZMEJQVUR4TUFsaldNR3M1TEFNTXVfMDdSTzc4b3o5SkU3OUFBQTFURFFYSWVSN09zQzdqbzM3dTVsZ2M4SW0weFd5Rk9XOTN2eGQ5eDZwa3VBcXBLTjhfTVY3aUd6bjY2WDdlTE4wMGg2T1lz?oc=5",
-   "source": "Radio Free Europe/Radio Liberty",
+   "source": "RFE/RL",
    "source_id": "gn_int",
    "group": "Critical incidents",
    "published": "2026-12-10T11:21:30+00:00",
@@ -486,16 +459,16 @@
    "12b61fd973c4",
    "16500bc0088a",
    "167249422fef",
+   "16980241b4ae",
    "188e11515f00",
    "1aa944dea583",
    "1c0b125fca59",
-   "1c2b90f5254a",
    "1fd478b47b36",
    "214f6beb2ffd",
    "2603c8e18501",
    "27b000227e66",
+   "2faa4335dcf4",
    "307e4b2d816c",
-   "32dcf3fe8d9f",
    "33bd78c21e51",
    "34ff8b3ba713",
    "350bcfcb1116",
@@ -515,16 +488,17 @@
    "623ef931f88c",
    "638102e5f22e",
    "65776f1a9d84",
-   "658c1ba604d7",
    "6a7103db8000",
    "6de0fb33f5fe",
    "71648791f4b8",
    "77acc1c8369a",
    "78e4f3283aa1",
    "79b6039e257a",
+   "79ee71daa7bd",
    "7fcb56464c2a",
    "81cd73deeef6",
    "83c9ca1d2d2e",
+   "84f83aba9632",
    "85be7d30dafd",
    "861a538767eb",
    "878037255eba",
@@ -534,12 +508,10 @@
    "8f2967e6b329",
    "9149090adff6",
    "919a3d468884",
-   "9c7220e4e863",
    "9d26bed00ec8",
    "9ede893c0f8f",
    "a0d61d64aacd",
-   "a14f25559558",
-   "a3649353b028",
+   "a235fa3d5f12",
    "a43ac23ac2da",
    "a5a0516953a4",
    "a7876a66ea0e",
@@ -547,6 +519,7 @@
    "aa99f22bef20",
    "ab2800705256",
    "ab9d7803c152",
+   "b270fa7ecce4",
    "b7de5dbca9ea",
    "bc8caeab8b91",
    "bd44efc7318b",
@@ -582,6 +555,7 @@
    "091c52a017f5",
    "0a39bd9a691a",
    "0c6bd65a1384",
+   "0cd31029aa11",
    "125730623aaa",
    "128838331b93",
    "129758891bf5",
@@ -605,6 +579,7 @@
    "3886976c4e78",
    "3c435a21a46e",
    "3e41ba31edee",
+   "3e8b3812768b",
    "40b19818f5e6",
    "45659d203e60",
    "46b9bb07bd42",
@@ -629,6 +604,7 @@
    "7ef0240147f6",
    "8092da155354",
    "80a8cc263c77",
+   "8757e387b354",
    "876e53a6f25a",
    "885cb623ee7f",
    "885eb8a2f636",
@@ -645,7 +621,6 @@
    "aafefa6cffe1",
    "aeeb6779e219",
    "b5992d559638",
-   "b6d57290fc14",
    "b7b929d285f8",
    "b97f30256179",
    "bad17f6ad0c7",
@@ -656,7 +631,6 @@
    "c28340ae3d29",
    "c49ac35bb97e",
    "c5b083aa17c1",
-   "c9555066b17a",
    "cce67131fd33",
    "cf4aacbe0f07",
    "d03b1aef6861",
@@ -664,7 +638,6 @@
    "d75cc0565d9b",
    "d9382b4e4bc6",
    "deea68e35ca8",
-   "e25abad5a88f",
    "e635bbb97eff",
    "e6cde84be28e",
    "e9d1aeba95ec",
