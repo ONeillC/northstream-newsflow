@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:04:39+00:00",
+ "generated": "2026-12-12T11:15:50+00:00",
  "window_days": 7,
  "sources": [
   {
@@ -40,7 +40,7 @@
    "group": "Research",
    "home": "https://www.sciencedirect.com/journal/environment-international",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "jhazmat",
@@ -189,6 +189,20 @@
    ]
   },
   {
+   "id": "717c51a36e7b",
+   "title": "Mixture risk assessment of micropollutants in southern Swedish surface waters: Molecular interaction mapping reveals biological targets beyond the standard test battery",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0160412026006148?dgcid=rss_sd_all",
+   "source": "Environment International",
+   "source_id": "envint",
+   "group": "Research",
+   "published": "2026-12-11T02:00:00+00:00",
+   "first_seen": "2026-12-12T11:15:50+00:00",
+   "topics": [
+    "Assessments",
+    "Water"
+   ]
+  },
+  {
    "id": "f4392e576e23",
    "title": "Persistent and emerging contaminants in edible bee products: A narrative review of occurrence evidence, indicative dietary exposure and the conditions for sentinel monitoring",
    "link": "https://www.sciencedirect.com/science/article/pii/S0160412026006057?dgcid=rss_sd_all",
@@ -238,14 +252,14 @@
    "topics": []
   },
   {
-   "id": "ce82d366209b",
+   "id": "d1e937f500ba",
    "title": "EU makes progress towards 2030 zero-pollution targets, including continued decline of air pollution",
-   "link": "https://10.140.186.168/en/newsroom/news/progressing-towards-2030-zero-pollution-targets",
+   "link": "https://www.eea.europa.eu/en/newsroom/news/progressing-towards-2030-zero-pollution-targets",
    "source": "European Environment Agency",
    "source_id": "eea",
    "group": "International regulators",
    "published": "2026-12-07T10:59:00+00:00",
-   "first_seen": "2026-12-11T21:04:39+00:00",
+   "first_seen": "2026-12-12T11:15:50+00:00",
    "topics": []
   }
  ],
@@ -274,31 +288,31 @@
    "efd1875dacaa"
   ],
   "eea": [
-   "08f65f54f927",
-   "1706a592581f",
-   "1c99e7e2c6f0",
-   "27db6513ecd7",
-   "2c29fabac783",
-   "56b708c7e3e5",
-   "57e66f010adc",
-   "6193ee1f560e",
-   "65c1f64135a5",
-   "75c9329f894d",
-   "7dd0cee7c97f",
-   "80f19d97d112",
-   "88db16d2225c",
-   "89616e7bef70",
-   "96bb4d7b2a95",
-   "9f54577c80de",
-   "a0c8b970a205",
-   "a80532f921c1",
-   "a83f9aaef403",
-   "ad0169f15a68",
-   "c93411a02324",
-   "cbd1b7a1d25c",
-   "cc293b924cea",
-   "ce82d366209b",
-   "cedd247a1157"
+   "03591b4c09b9",
+   "1329283c6f4d",
+   "1c6b861cd884",
+   "37328e70d18f",
+   "4e77d61ca9d1",
+   "4e7a4bcce911",
+   "528b3ff20b8d",
+   "70aabf1bb0e3",
+   "71a119473d99",
+   "76daefc92272",
+   "7990e0691675",
+   "96cfe684686f",
+   "9941712ebbac",
+   "a1f3036b44d1",
+   "ca19cd22a4c7",
+   "cac45f170fc6",
+   "d1e937f500ba",
+   "d99491fbacc6",
+   "e126e5c7b450",
+   "e170844e1f62",
+   "e3c94ffb9181",
+   "ec5b1cdebe7f",
+   "eed9792cdf80",
+   "f2f08371541a",
+   "fda3be139193"
   ],
   "csb": [
    "02cfd75bf785",
@@ -369,6 +383,7 @@
    "6e84215d66c1",
    "6ea47cf2f57f",
    "6ecd2f649ff2",
+   "717c51a36e7b",
    "7b5d5865928f",
    "7c4317cbe118",
    "7e6ccabf2997",
