@@ -1,136 +1,241 @@
 {
-  "window_days": 7,
-  "user_agent": "Mozilla/5.0 (compatible; NorthstreamNewsflow/1.0; +https://northstream.com.au/newsflow/)",
-  "filters": {
-    "chemicals": "PFAS|PFCA|PFSA|PFAA|GenX|PFOS|PFOA|PFHxS|perfluoro|polyfluoro|fluorinated|forever chemical|trifluoroacetic|\\bTFA\\b|microplastic|nanoplastic|plastic additive|endocrine|bisphenol|phthalate|flame retardant|PBDE|emerging contaminant|micropollutant|persistent organic|\\bPOPs?\\b|pesticide|herbicide|insecticide|fungicide|glyphosate|neonicotinoid|chlorpyrifos|heavy metal|cadmium|mercury|arsenic|chromium|asbestos|benzene|solvent|hazardous|chemical|contaminat|pollut|toxic|residue|food contact|packaging migration|6PPD|silica|dioxin|PCB",
-    "research": "PFAS|PFCA|PFSA|PFAA|PFECA|GenX|PFOS|PFOA|PFHxS|perfluoro|polyfluoro|fluorinated|trifluoroacetic|\\bTFA\\b|microplastic|nanoplastic|plastic additive|tyre wear|tire wear|6PPD|endocrine|bisphenol|phthalate|flame retardant|PBDE|organophosphate ester|emerging contaminant|micropollutant|persistent organic|persistent, mobile|\\bPMT\\b|pesticide|neonicotinoid|glyphosate|substitution|safer alternative|Australia"
+ "window_days": 7,
+ "user_agent": "Mozilla/5.0 (compatible; NorthstreamNewsflow/1.0; +https://northstream.com.au/newsflow/)",
+ "filters": {
+  "chemicals": "PFAS|PFCA|PFSA|PFAA|GenX|PFOS|PFOA|PFHxS|perfluoro|polyfluoro|fluorinated|forever chemical|trifluoroacetic|\\bTFA\\b|microplastic|nanoplastic|plastic additive|endocrine|bisphenol|phthalate|flame retardant|PBDE|emerging contaminant|micropollutant|persistent organic|\\bPOPs?\\b|pesticide|herbicide|insecticide|fungicide|glyphosate|neonicotinoid|chlorpyrifos|heavy metal|cadmium|mercury|arsenic|chromium|asbestos|benzene|solvent|hazardous|chemical|contaminat|pollut|toxic|residue|food contact|packaging migration|6PPD|silica|dioxin|PCB",
+  "research": "PFAS|PFCA|PFSA|PFAA|PFECA|GenX|PFOS|PFOA|PFHxS|perfluoro|polyfluoro|fluorinated|trifluoroacetic|\\bTFA\\b|microplastic|nanoplastic|plastic additive|tyre wear|tire wear|6PPD|endocrine|bisphenol|phthalate|flame retardant|PBDE|organophosphate ester|emerging contaminant|micropollutant|persistent organic|persistent, mobile|\\bPMT\\b|pesticide|neonicotinoid|glyphosate|substitution|safer alternative|Australia"
+ },
+ "sources": [
+  {
+   "id": "gn_int",
+   "name": "Major news outlets, international (via Google News)",
+   "group": "Critical incidents",
+   "kind": "incidents",
+   "type": "rss",
+   "region": "International",
+   "major_only": true,
+   "url": "https://news.google.com/rss/search?q=%28explosion%20OR%20blast%20OR%20fire%20OR%20leak%20OR%20spill%20OR%20toxic%29%20%28factory%20OR%20plant%20OR%20refinery%20OR%20chemical%20OR%20explosives%20OR%20warehouse%20OR%20mine%20OR%20depot%20OR%20pipeline%29%20%28killed%20OR%20dead%20OR%20injured%20OR%20evacuated%29%20when%3A7d&hl=en-GB&gl=GB&ceid=GB:en",
+   "home": "https://news.google.com/"
   },
-  "sources": [
-    {
-      "id": "fsanz",
-      "name": "FSANZ",
-      "group": "Australian regulators",
-      "type": "rss",
-      "url": "https://www.foodstandards.gov.au/news-rss.xml",
-      "home": "https://www.foodstandards.gov.au/news",
-      "filter": "chemicals"
-    },
-    {
-      "id": "nswepa",
-      "name": "NSW EPA",
-      "group": "Australian regulators",
-      "type": "nswepa_html",
-      "url": "https://www.epa.nsw.gov.au/news",
-      "home": "https://www.epa.nsw.gov.au/news"
-    },
-    {
-      "id": "eea",
-      "name": "European Environment Agency",
-      "group": "International regulators",
-      "type": "rss",
-      "url": "https://www.eea.europa.eu/en/newsroom/rss-feeds/eeas-press-releases-rss/rss.xml",
-      "home": "https://www.eea.europa.eu/en/newsroom",
-      "filter": "chemicals"
-    },
-    {
-      "id": "csb",
-      "name": "US Chemical Safety Board",
-      "group": "Incidents and investigations",
-      "type": "rss",
-      "url": "https://www.csb.gov/rss/news.aspx",
-      "home": "https://www.csb.gov/news/"
-    },
-    {
-      "id": "envint",
-      "name": "Environment International",
-      "group": "Research",
-      "type": "rss",
-      "url": "https://rss.sciencedirect.com/publication/science/01604120",
-      "home": "https://www.sciencedirect.com/journal/environment-international",
-      "filter": "research"
-    },
-    {
-      "id": "jhazmat",
-      "name": "Journal of Hazardous Materials",
-      "group": "Research",
-      "type": "rss",
-      "url": "https://rss.sciencedirect.com/publication/science/03043894",
-      "home": "https://www.sciencedirect.com/journal/journal-of-hazardous-materials",
-      "filter": "research"
-    },
-    {
-      "id": "watres",
-      "name": "Water Research",
-      "group": "Research",
-      "type": "rss",
-      "url": "https://rss.sciencedirect.com/publication/science/00431354",
-      "home": "https://www.sciencedirect.com/journal/water-research",
-      "filter": "research"
-    },
-    {
-      "id": "envpol",
-      "name": "Environmental Pollution",
-      "group": "Research",
-      "type": "rss",
-      "url": "https://rss.sciencedirect.com/publication/science/02697491",
-      "home": "https://www.sciencedirect.com/journal/environmental-pollution",
-      "filter": "research"
-    },
-    {
-      "id": "stoten",
-      "name": "Science of the Total Environment",
-      "group": "Research",
-      "type": "rss",
-      "url": "https://rss.sciencedirect.com/publication/science/00489697",
-      "home": "https://www.sciencedirect.com/journal/science-of-the-total-environment",
-      "filter": "research"
-    }
-  ],
-  "watch_manually": [
-    {
-      "name": "AICIS",
-      "why": "Blocks automated access from cloud servers",
-      "url": "https://www.industrialchemicals.gov.au/news-and-notices"
-    },
-    {
-      "name": "Safe Work Australia",
-      "why": "Blocks automated access from cloud servers",
-      "url": "https://www.safeworkaustralia.gov.au/media-centre"
-    },
-    {
-      "name": "APVMA",
-      "why": "No news feed",
-      "url": "https://www.apvma.gov.au/news-and-publications/news"
-    },
-    {
-      "name": "DCCEEW",
-      "why": "No news feed",
-      "url": "https://www.dcceew.gov.au/about/news"
-    },
-    {
-      "name": "EPA Victoria",
-      "why": "No news feed",
-      "url": "https://www.epa.vic.gov.au/about-epa/news-media-and-updates"
-    },
-    {
-      "name": "CSIRO",
-      "why": "No news feed",
-      "url": "https://www.csiro.au/en/news"
-    },
-    {
-      "name": "ECHA",
-      "why": "Blocks automated access",
-      "url": "https://echa.europa.eu/news"
-    },
-    {
-      "name": "US EPA",
-      "why": "Blocks automated access",
-      "url": "https://www.epa.gov/newsreleases"
-    },
-    {
-      "name": "Environmental Science & Technology (ACS)",
-      "why": "Blocks automated access",
-      "url": "https://pubs.acs.org/journal/esthag"
-    }
-  ]
+  {
+   "id": "gn_au",
+   "name": "Major news outlets, Australia (via Google News)",
+   "group": "Critical incidents",
+   "kind": "incidents",
+   "type": "rss",
+   "region": "Australia",
+   "major_only": true,
+   "url": "https://news.google.com/rss/search?q=%28explosion%20OR%20blast%20OR%20fire%20OR%20leak%20OR%20spill%20OR%20toxic%29%20%28factory%20OR%20plant%20OR%20refinery%20OR%20chemical%20OR%20explosives%20OR%20warehouse%20OR%20mine%20OR%20depot%20OR%20pipeline%29%20%28Australia%20OR%20NSW%20OR%20Victoria%20OR%20Queensland%20OR%20%22Western%20Australia%22%20OR%20%22South%20Australia%22%20OR%20Tasmania%20OR%20%22Northern%20Territory%22%29%20when%3A7d&hl=en-AU&gl=AU&ceid=AU:en",
+   "home": "https://news.google.com/"
+  },
+  {
+   "id": "abc_au",
+   "name": "ABC News (Australia)",
+   "group": "Critical incidents",
+   "kind": "incidents",
+   "type": "rss",
+   "region": "Australia",
+   "outlet": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+   "home": "https://www.abc.net.au/news/justin"
+  },
+  {
+   "id": "bbc_world",
+   "name": "BBC News, World",
+   "group": "Critical incidents",
+   "kind": "incidents",
+   "type": "rss",
+   "region": "International",
+   "outlet": "BBC News",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "home": "https://www.bbc.com/news/world"
+  },
+  {
+   "id": "fsanz",
+   "name": "FSANZ",
+   "group": "Australian regulators",
+   "type": "rss",
+   "url": "https://www.foodstandards.gov.au/news-rss.xml",
+   "home": "https://www.foodstandards.gov.au/news",
+   "filter": "chemicals"
+  },
+  {
+   "id": "nswepa",
+   "name": "NSW EPA",
+   "group": "Australian regulators",
+   "type": "nswepa_html",
+   "url": "https://www.epa.nsw.gov.au/news",
+   "home": "https://www.epa.nsw.gov.au/news"
+  },
+  {
+   "id": "eea",
+   "name": "European Environment Agency",
+   "group": "International regulators",
+   "type": "rss",
+   "url": "https://www.eea.europa.eu/en/newsroom/rss-feeds/eeas-press-releases-rss/rss.xml",
+   "home": "https://www.eea.europa.eu/en/newsroom",
+   "filter": "chemicals"
+  },
+  {
+   "id": "csb",
+   "name": "US Chemical Safety Board",
+   "group": "Incidents and investigations",
+   "type": "rss",
+   "url": "https://www.csb.gov/rss/news.aspx",
+   "home": "https://www.csb.gov/news/"
+  },
+  {
+   "id": "envint",
+   "name": "Environment International",
+   "group": "Research",
+   "type": "rss",
+   "url": "https://rss.sciencedirect.com/publication/science/01604120",
+   "home": "https://www.sciencedirect.com/journal/environment-international",
+   "filter": "research"
+  },
+  {
+   "id": "jhazmat",
+   "name": "Journal of Hazardous Materials",
+   "group": "Research",
+   "type": "rss",
+   "url": "https://rss.sciencedirect.com/publication/science/03043894",
+   "home": "https://www.sciencedirect.com/journal/journal-of-hazardous-materials",
+   "filter": "research"
+  },
+  {
+   "id": "watres",
+   "name": "Water Research",
+   "group": "Research",
+   "type": "rss",
+   "url": "https://rss.sciencedirect.com/publication/science/00431354",
+   "home": "https://www.sciencedirect.com/journal/water-research",
+   "filter": "research"
+  },
+  {
+   "id": "envpol",
+   "name": "Environmental Pollution",
+   "group": "Research",
+   "type": "rss",
+   "url": "https://rss.sciencedirect.com/publication/science/02697491",
+   "home": "https://www.sciencedirect.com/journal/environmental-pollution",
+   "filter": "research"
+  },
+  {
+   "id": "stoten",
+   "name": "Science of the Total Environment",
+   "group": "Research",
+   "type": "rss",
+   "url": "https://rss.sciencedirect.com/publication/science/00489697",
+   "home": "https://www.sciencedirect.com/journal/science-of-the-total-environment",
+   "filter": "research"
+  }
+ ],
+ "watch_manually": [
+  {
+   "name": "AICIS",
+   "why": "Blocks automated access from cloud servers",
+   "url": "https://www.industrialchemicals.gov.au/news-and-notices"
+  },
+  {
+   "name": "Safe Work Australia",
+   "why": "Blocks automated access from cloud servers",
+   "url": "https://www.safeworkaustralia.gov.au/media-centre"
+  },
+  {
+   "name": "APVMA",
+   "why": "No news feed",
+   "url": "https://www.apvma.gov.au/news-and-publications/news"
+  },
+  {
+   "name": "DCCEEW",
+   "why": "No news feed",
+   "url": "https://www.dcceew.gov.au/about/news"
+  },
+  {
+   "name": "EPA Victoria",
+   "why": "No news feed",
+   "url": "https://www.epa.vic.gov.au/about-epa/news-media-and-updates"
+  },
+  {
+   "name": "CSIRO",
+   "why": "No news feed",
+   "url": "https://www.csiro.au/en/news"
+  },
+  {
+   "name": "ECHA",
+   "why": "Blocks automated access",
+   "url": "https://echa.europa.eu/news"
+  },
+  {
+   "name": "US EPA",
+   "why": "Blocks automated access",
+   "url": "https://www.epa.gov/newsreleases"
+  },
+  {
+   "name": "Environmental Science & Technology (ACS)",
+   "why": "Blocks automated access",
+   "url": "https://pubs.acs.org/journal/esthag"
+  }
+ ],
+ "major_outlets": [
+  "Reuters",
+  "Associated Press",
+  "AP News",
+  "BBC",
+  "ABC News",
+  "Al Jazeera",
+  "The Guardian",
+  "CNN",
+  "NBC News",
+  "CBS News",
+  "Sky News",
+  "SBS",
+  "9News",
+  "9 News",
+  "7NEWS",
+  "7 News",
+  "Sydney Morning Herald",
+  "The Age",
+  "The Australian",
+  "news.com.au",
+  "Australian Financial Review",
+  "Financial Times",
+  "Bloomberg",
+  "New York Times",
+  "Washington Post",
+  "Wall Street Journal",
+  "France 24",
+  "DW",
+  "Deutsche Welle",
+  "Euronews",
+  "The Independent",
+  "The Telegraph",
+  "NPR",
+  "CNBC",
+  "South China Morning Post",
+  "Straits Times",
+  "CNA",
+  "Channel NewsAsia",
+  "Nikkei",
+  "Kyodo",
+  "Times of India",
+  "Hindustan Times",
+  "Japan Times",
+  "RNZ",
+  "NZ Herald",
+  "Radio Free Europe",
+  "RFE/RL",
+  "AFP",
+  "The Times",
+  "Brisbane Times",
+  "WAtoday",
+  "The West Australian",
+  "Herald Sun",
+  "Courier Mail",
+  "The Advertiser",
+  "Daily Telegraph",
+  "NT News",
+  "Canberra Times",
+  "Hobart Mercury"
+ ]
 }
