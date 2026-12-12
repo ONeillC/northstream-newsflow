@@ -102,8 +102,9 @@ def parse_feed(raw):
             m = re.search(r"Available online\s+(\d{1,2}\s+[A-Za-z]+\s+\d{4})", html.unescape(desc))
             if m:
                 date = parse_date(m.group(1))
+        outlet = clean(child_text(el, "source") or "")
         if title and link:
-            out.append({"title": title, "link": link, "date": date, "extra": clean(desc)[:300]})
+            out.append({"title": title, "link": link, "date": date, "extra": clean(desc)[:300], "outlet": outlet})
     return out
 
 
@@ -137,6 +138,88 @@ def tag_topics(text):
 
 def item_id(link):
     return hashlib.sha1(link.encode()).hexdigest()[:12]
+
+
+# ---- Critical incidents (major news outlets) -------------------------------------------
+# A headline counts as a critical incident when it names an incident, an industrial or
+# chemical setting, and a serious consequence, and is not about armed conflict or bushfire.
+INC_EVENT = r"explo(sion|sions|des|ded)|\bblasts?\b|\bfires?\b|\bblaze\b|inferno|\bleaks?\b|\bleaking\b|\bspills?\b|toxic (cloud|smoke|gas|plume|fumes)|gas cloud|chemical release|hazmat|derail"
+INC_SITE = r"factory|factories|\bplants?\b|refiner|chemical|industrial|warehouse|\bmines?\b|mining|explosives|munitions|ammunition|\bdepot\b|pipeline|tanker|\bport\b|facility|facilities|smelter|fertili[sz]er|ammonia|chlorine|\bacid\b|hazardous|petrochemical|\bLNG\b|fuel|\boil\b|batter(y|ies)|lithium|recycling|\bwaste\b|\bgas\b|pesticide|solvent|works\b"
+INC_SEVERE = r"\bkill|\bdead\b|death|\bdies\b|\bdied\b|fatal|injur|\bhurt\b|hospital|casualt|evacuat|missing|trapped|shelter in place|emergency warning|toxic|major incident|massive|\bhuge\b|state of emergency|\blockdown\b|stay indoors|hazmat"
+INC_EXCLUDE = r"missile|\bdrones?\b|air ?strikes?|shelling|\bbomb(s|ing|ed|er)?\b|\bwar\b|terror|militant|gunman|shooting|rocket attack|\btroops\b|insurgent|\bHamas\b|Hezbollah|Houthi|landmine|bushfire|wildfire|forest fire|grass ?fire|\bhouse fire|\bhome fire|apartment|unit block|car fire|vehicle fire|arson|stock market|shares|\bprices?\b|\bfired\b|ceasefire|crossfire|under fire|fire(s|d)? (back|up)|opens? fire|fire chief|firing|sacked"
+AU_PLACES = r"\bAustralia|\bAussie|\bNSW\b|New South Wales|\bVictoria(n)?\b|Queensland|Tasmania|Northern Territory|\bACT\b|\bWA\b|Western Australia|South Australia|Sydney|Melbourne|Brisbane|\bPerth\b|Adelaide|Hobart|Darwin|Canberra|Gold Coast|Sunshine Coast|Newcastle|Wollongong|Geelong|Townsville|Cairns|Mackay|Gladstone|Rockhampton|Toowoomba|Ballarat|Bendigo|Launceston|Kwinana|Pilbara|Kalgoorlie|Port Hedland|Hunter Valley|Botany|Kurnell|Altona|Laverton|Port Kembla|Whyalla|Mount Isa|Bowen Basin"
+FOREIGN = r"\bChina|Chinese|\bIndia|Indian\b|\bUS\b|\bU\.S\.|America|United States|Texas|California|Louisiana|Ohio|\bUK\b|Britain|British|England|English|London|Scotland|Wales|\bFrance|French|Germany|German|\bItaly|Italian|Spain|Spanish|Russia|Ukrain|Serbia|Belgrade|Balkan|\bJapan|Korea|Indonesia|Malaysia|Philippine|Thailand|Thai\b|Vietnam|Pakistan|Bangladesh|\bIran|\bIraq|Israel|Gaza|Turk|Egypt|Nigeria|South Africa|Brazil|Mexic|Canada|Canadian|New Zealand|\bNZ\b|Chile|\bPeru|Argentin|Europe|\bEU\b|Taiwan|Hong Kong|Singapore|Sri Lanka|Nepal|Kenya|Ghana|Saudi|\bUAE\b|Dubai|Qatar|Syria|Lebanon|Poland|Polish|Netherlands|Dutch|Belgi|Sweden|Swedish|Norway|Finland|Czech|Romania|Bulgaria|Greece|Greek|Portugal|Ireland|Irish|Colombia|Venezuela|Kazakh|Mongolia|Papua|\bPNG\b|Fiji|Africa|Asia\b|Middle East"
+
+GENERIC = set("""explosion explosions blast blasts fire fires blaze leak leaks spill factory plant plants chemical
+industrial warehouse killed kills dead death deaths injured injures least more than over after with from
+people workers worker huge massive major says said news live update updates reports report latest what know
+about into near city town toll rises rise residents evacuated evacuation hospital local officials police
+""".split())
+
+
+def outlet_ok(name, majors):
+    n = name.lower()
+    return any(m.lower() in n for m in majors)
+
+
+def is_critical(title):
+    return (re.search(INC_EVENT, title, re.I) and re.search(INC_SITE, title, re.I)
+            and re.search(INC_SEVERE, title, re.I) and not re.search(INC_EXCLUDE, title, re.I))
+
+
+def region_of(title, default):
+    au, foreign = re.search(AU_PLACES, title), re.search(FOREIGN, title)
+    if au and not foreign:
+        return "Australia"
+    if foreign and not au:
+        return "International"
+    return default
+
+
+def _tokens(title):
+    words = re.findall(r"[a-z0-9]+", title.lower())
+    return {w[:5] for w in words if len(w) > 3 or w.isdigit()}
+
+
+def _distinct(title):
+    words = re.findall(r"[a-z]+", title.lower())
+    return {w[:5] for w in words if len(w) > 3 and w not in GENERIC}
+
+
+def cluster_incidents(items):
+    """Merge reports of the same event from different outlets into one item with 'also' links."""
+    order = sorted(items, key=lambda i: i["published"] or i["first_seen"])  # earliest report leads
+    groups = []
+    for it in order:
+        t, d = _tokens(it["title"]), _distinct(it["title"])
+        for g in groups:
+            if g["region"] != it["region"]:
+                continue
+            jac = len(t & g["_t"]) / max(1, len(t | g["_t"]))
+            if jac >= 0.2 and (d & g["_d"]):
+                g["also"].append({"source": it["source"], "link": it["link"], "title": it["title"]})
+                g["_t"] |= t
+                g["_d"] |= d
+                latest = it["published"] or it["first_seen"]
+                if latest > (g["updated"] or ""):
+                    g["updated"] = latest
+                break
+        else:
+            g = dict(it)
+            g.update({"also": list(it.get("also", [])), "_t": set(t), "_d": set(d), "updated": it["published"] or it["first_seen"]})
+            groups.append(g)
+    out = []
+    for g in groups:
+        g.pop("_t"), g.pop("_d")
+        seen_src = {g["source"]}
+        uniq = []
+        for a in g["also"]:
+            if a["source"] not in seen_src:
+                seen_src.add(a["source"])
+                uniq.append(a)
+        g["also"] = uniq[:5]
+        out.append(g)
+    return out
 
 
 def main():
@@ -178,7 +261,16 @@ def main():
             for e in entries:
                 if re.match(r"(Corrigendum|Erratum|Retraction|Expression of concern)", e["title"], re.I):
                     continue
-                if flt and not re.search(flt, e["title"] + " " + (e["extra"] if src["group"] != "Research" else ""), re.I):
+                incident = src.get("kind") == "incidents"
+                if incident:
+                    outlet = e.get("outlet") or src.get("outlet", "")
+                    if outlet and e["title"].endswith(" - " + outlet):
+                        e["title"] = e["title"][: -len(" - " + outlet)].strip()
+                    if src.get("major_only") and not outlet_ok(outlet, cfg.get("major_outlets", [])):
+                        continue
+                    if not is_critical(e["title"]):
+                        continue
+                elif flt and not re.search(flt, e["title"] + " " + (e["extra"] if src["group"] != "Research" else ""), re.I):
                     continue
                 iid = item_id(e["link"])
                 first_seen = previous.get(iid, {}).get("first_seen") or NOW.isoformat(timespec="seconds")
@@ -201,6 +293,9 @@ def main():
                     "first_seen": first_seen,
                     "topics": tag_topics(e["title"]),
                 }
+                if incident:
+                    items[iid]["source"] = outlet or src["name"]
+                    items[iid]["region"] = region_of(e["title"], src.get("region", "International"))
                 st["count"] += 1
             st["ok"] = True
         except Exception as exc:  # one broken source must not stop the rest
@@ -219,7 +314,9 @@ def main():
     def sort_key(i):
         return i["published"] or i["first_seen"]
 
-    ordered = sorted(items.values(), key=sort_key, reverse=True)
+    plain = [i for i in items.values() if i["group"] != "Critical incidents"]
+    incidents = cluster_incidents([i for i in items.values() if i["group"] == "Critical incidents"])
+    ordered = sorted(plain + incidents, key=sort_key, reverse=True)
     data = {
         "generated": NOW.isoformat(timespec="seconds"),
         "window_days": window.days,
