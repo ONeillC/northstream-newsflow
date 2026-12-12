@@ -157,6 +157,21 @@ about into near city town toll rises rise residents evacuated evacuation hospita
 """.split())
 
 
+OUTLET_NAMES = [  # tidy the long names Google News gives some outlets
+    ("Australian Broadcasting Corporation", "ABC News (Australia)"),
+    ("ABC News & Headlines", "ABC News (Australia)"),
+    ("Radio Free Europe/Radio Liberty", "RFE/RL"),
+    ("AP News", "AP"),
+]
+
+
+def tidy_outlet(name):
+    for needle, nice in OUTLET_NAMES:
+        if needle.lower() in name.lower():
+            return nice
+    return name
+
+
 def outlet_ok(name, majors):
     n = name.lower()
     return any(m.lower() in n for m in majors)
@@ -196,7 +211,8 @@ def cluster_incidents(items):
             if g["region"] != it["region"]:
                 continue
             jac = len(t & g["_t"]) / max(1, len(t | g["_t"]))
-            if jac >= 0.2 and (d & g["_d"]):
+            shared = d & g["_d"]
+            if len(shared) >= 2 or (jac >= 0.2 and shared):
                 g["also"].append({"source": it["source"], "link": it["link"], "title": it["title"]})
                 g["_t"] |= t
                 g["_d"] |= d
@@ -294,7 +310,7 @@ def main():
                     "topics": tag_topics(e["title"]),
                 }
                 if incident:
-                    items[iid]["source"] = outlet or src["name"]
+                    items[iid]["source"] = tidy_outlet(outlet) if outlet else src["name"]
                     items[iid]["region"] = region_of(e["title"], src.get("region", "International"))
                 st["count"] += 1
             st["ok"] = True
