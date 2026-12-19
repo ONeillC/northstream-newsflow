@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:10:31+00:00",
+ "generated": "2026-12-19T14:21:50+00:00",
  "window_days": 7,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "group": "Critical incidents",
    "home": "https://news.google.com/",
    "ok": true,
-   "count": 22
+   "count": 18
   },
   {
    "id": "gn_au",
@@ -72,7 +72,7 @@
    "group": "Research",
    "home": "https://www.sciencedirect.com/journal/environment-international",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "jhazmat",
@@ -80,7 +80,7 @@
    "group": "Research",
    "home": "https://www.sciencedirect.com/journal/journal-of-hazardous-materials",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "watres",
@@ -88,7 +88,7 @@
    "group": "Research",
    "home": "https://www.sciencedirect.com/journal/water-research",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "id": "envpol",
@@ -155,6 +155,34 @@
   }
  ],
  "items": [
+  {
+   "id": "b3a307dcec88",
+   "title": "Microalgae-bacteria-fungi symbiosis for removing nutrients and antibiotic resistance genes from swine wastewater under polyethylene microplastic stress",
+   "link": "https://www.sciencedirect.com/science/article/pii/S0304389426035211?dgcid=rss_sd_all",
+   "source": "Journal of Hazardous Materials",
+   "source_id": "jhazmat",
+   "group": "Research",
+   "published": null,
+   "first_seen": "2026-12-19T14:21:50+00:00",
+   "topics": [
+    "Plastics",
+    "Water"
+   ]
+  },
+  {
+   "id": "0f94dc876bd3",
+   "title": "Towards optimized degradation of long- and short-chain PFAS in water by means of nanopulsed cold atmospheric plasma: gas-liquid DBD versus plasma bubble reactors and the transformation pathways of PFOS and PFPeA",
+   "link": "https://www.sciencedirect.com/science/article/pii/S004313542602230X?dgcid=rss_sd_all",
+   "source": "Water Research",
+   "source_id": "watres",
+   "group": "Research",
+   "published": null,
+   "first_seen": "2026-12-19T14:21:50+00:00",
+   "topics": [
+    "PFAS",
+    "Water"
+   ]
+  },
   {
    "id": "4daf1764a888",
    "title": "Untargeted metabolomics identifies field-transferable pesticide exposure signatures in honeybees",
@@ -555,27 +583,27 @@
      "title": "Two dead and many more injured after mine explosion in India"
     },
     {
-     "source": "Al Jazeera",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV21FX2RNa01uS042NklFbk1LVTNWN3Fvd193VUVHTU5YY0RfaUR4dk5vSXZZdm1XaV81UmQ3emtXbktYYnFHRG5VYUQ2UkRNVUdoRnpOelVOMzk2Mlc3N1BqMWhyMHdZZnMyWGMtRy04SXppMU5ob3VCbE9KMXlqOXIwVFEweU1IWHFlRVY3WdIBlAFBVV95cUxQcVZkeGtadm9zTU5xMzRWUW5LMTI1M0Zkc1lBNE1mQjBSNVdMM2JkYVl5a3NYNXJCUW54QkFBeV9pSnJSaGFYSHZ6dDUteFlFRlJUV3lEeGF3MmliSUtFWXVjeUdFamJENW0zUkpjQzlIMFFkaXdCZWtiNHhMcWpWR0lMa2RrM0Fxa3d5Tm9JZ05fZ240?oc=5",
-     "title": "India coal mine blast death toll rises to 18"
-    },
-    {
      "source": "NBC News",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTltbW5adjlSV2ZzVjFIYXRoMzFyMi1iY0tYRENPNno5ejJvbHhhOEVzN3l5U2NhQWVYWW1PSVJvc0Z6NDhDdy1Pb0puLUpoOUZUMWRCTkZrX1NudElnNGNDU3hoY1VObWx5LVREbjdRckxscTEwdnhYNjAtSnM2a3Fhb29pSENnY3lBRkpGTDQtYVFvTllDZWxrcEdnOTBiWmpTVGowa1hsMV9xc1c0YmplalNtUQ?oc=5",
      "title": "18 dead, dozens missing in Indian coal mine explosion after toxic gas warnings"
     },
     {
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3VTYlN2RDZJRUxMYUJad1NlSC1mVjhuQjhOWEdYaDZRYm1xSDY0dlM0UXFXMzJ6Q3Q5RXlTNjdDM21mQ3h2dVRiTVluendlVkpDTVV6X21YRXJTNGc2UXZZemVSc2c1T3plcExTSWMwUFRjamF4OGU1YWNPb1c5Y2NtelZkb3JRcnBfZi1jOUxsZ0lfeE00V0ZHRE93UDJkQW5IUdIBqgFBVV95cUxPSnZvcl9wdndQTDRNdmpHTUtXbHhnbW5RSHJ2aTdxTXFCZ1locWNCZndCbkJJT1V6NjZFMmVkcGQ5WDdaVUpqc0F1c0MzVGdqWE42ejNDbHJXMG11QWUxX1BVT0NIWk9jUmdvWFQxNjE4MGZYT2YyLXVlOVV4NlV2T0dyLVB2TDdPZVZnT1pNdExqQUNxd05taXppNXR1QVFNNUdtQVJ0YjUxdw?oc=5",
-     "title": "Death toll at explosion-hit coal mine in eastern India rises to 42"
+     "source": "Al Jazeera",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWhSWHNWMTJSQnNPM3haSGxZYWlYRV9wZnIwWFdKX2paNG45ZDhwNDJxVzR2LVItRnJHUTFNRkJJV2xIb2s1dHZ1YWF1N3BGbWJucEVUNWtibkJJbnYxaTJiXzVQSjdfU25nLUI3SkFwZ3F2Mmg2ZDl1VWlnLWkyajBTT0lCYlg1eXd0WGJ1UGFFTUZDVFdrQtIBngFBVV95cUxOTmtrUTAxM0l0c3A1amYyQ1VBMXh5T0RMa0J5VjNnSVVMaVF6R04xaFBVelVUNHJLODBCU2d0Z001NXR6R1lDQ1RIOVoxMnlnWEVMcFNDdC1zSGIydndyQld0VklIdWFoLXhLMkdBSzB2bkR0OUl5S01XZGxIMEd4aGpNT3NraU9zX2EyX2xXcWdtTzZmZ3h3S0oxakhfUQ?oc=5",
+     "title": "Death toll rises to 33 in India coal mine explosion"
     },
     {
      "source": "Reuters",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
      "title": "India mine blast kills 36, prospects dim for about two dozen trapped miners"
+    },
+    {
+     "source": "The Straits Times",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUpoVXo4a0JtaU9Eek1QWncwa0RLc2hsd2M5MFNfWDllRWxROHIwU1IxS0puWkRJcWQ5aGt1YWMyVjhjb1RHYmNsZGt0RVE1Nl8yZ3RmbWd0SUEwRi1la19Va1JVSFhQSUZhcjQ4b3YyNHpPTjBWdklCVWhwcm54bmVBZGRDTkdyclVyQVRQSTFWRWxpbEZsR3o2bnZESFREUEN0WWpLMENRcEo2YzlxOHlGN2d6UnhXaTl4cnhsbV9WQQ?oc=5",
+     "title": "India coal mine blast kills 42, few hopes left for trapped workers"
     }
    ],
-   "updated": "2026-12-19T04:40:35+00:00"
+   "updated": "2026-12-19T13:24:10+00:00"
   },
   {
    "id": "ca11d6ef4f28",
@@ -589,6 +617,22 @@
    "topics": [
     "Plastics"
    ]
+  },
+  {
+   "id": "574bd0d24ce0",
+   "title": "Death toll from Serbia factory explosion rises to 13; more than 1,700 injured",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFVUSmQ5QnBVc3lydG1DQ2Y5a2RjclNyU0FpLTNZb1QxQW95ZWh0aUN6Rmo4NzhFOTIzZlpmRWVyRzhEZFRmSkdkSy1tNzVsTXAxSmFmclhxVkNQVWtSS29JUGJLX1RwM2dKX1RoZlo1azZPeXFXQnlBaDYxV3E2c1FRVFdkMUpJTGt4S3duRUJVaUpwbXVfLUN1Y2Rfdw?oc=5",
+   "source": "The Washington Post",
+   "source_id": "gn_int",
+   "group": "Critical incidents",
+   "published": "2026-12-13T23:45:00+00:00",
+   "first_seen": "2026-12-19T14:21:50+00:00",
+   "topics": [
+    "Incidents"
+   ],
+   "region": "International",
+   "also": [],
+   "updated": "2026-12-13T23:45:00+00:00"
   },
   {
    "id": "367fc4383154",
@@ -654,50 +698,6 @@
    "topics": [
     "Plastics"
    ]
-  },
-  {
-   "id": "717c51a36e7b",
-   "title": "Mixture risk assessment of micropollutants in southern Swedish surface waters: molecular interaction mapping reveals biological targets beyond the standard test battery",
-   "link": "https://www.sciencedirect.com/science/article/pii/S0160412026006148?dgcid=rss_sd_all",
-   "source": "Environment International",
-   "source_id": "envint",
-   "group": "Research",
-   "published": null,
-   "first_seen": "2026-12-12T11:15:50+00:00",
-   "topics": [
-    "Assessments",
-    "Water"
-   ]
-  },
-  {
-   "id": "2a35a2e060a7",
-   "title": "Licensable picture: 700 injured in Serbian explosives factory blast",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON1l0TXE3S1JCeloxbWRwekhpLXBKeWFna0VLWndWUUw5a2ZSOTZtZkpjc0x0MHd6eUZoeVlWdUFuZDRUbFpUQWxpSDNzUE9KQzhfRll5d3VnV3huZTVOUU1jOTdUc2JtN1FONjEwUHFGcHRXN1NUUExxdFU0Y1RPVDkxQm40aEtLanlobWlDdEpPRDlzaWhaZm9WaElkTXVqVlFLX2hHUEFCVVBrZmRuYVplVVVLS2lHd0E2NlVtd09sbFpZTzRoTmNEb3l1X2ZVeTdYNDk3OVZUYVE?oc=5",
-   "source": "Reuters Connect",
-   "source_id": "gn_int",
-   "group": "Critical incidents",
-   "published": "2026-12-12T08:17:00+00:00",
-   "first_seen": "2026-12-19T08:10:31+00:00",
-   "topics": [],
-   "region": "International",
-   "also": [
-    {
-     "source": "The Guardian",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOczRkVDJXTE9RZnh1ZEhaYkFjR1dlVk9lX0xlY0F4eVJERmRHdVRYaVh0VG5mRWh5WHdZeDBUX2t4TFNDT1F1bWgyRmdTeWpNb0ZFRnpzN056LWFiYzFReGd0ajRmaDk0TzBoTUVHMEo1ZVFYZlQ2S0pnR016VHJEUlVPTGVOcTFCMkNKbEt5bnI2cmVKOUZiYkV0NmNLSmVVc3pWckItSGY0WVJsclpCOTV3dU5JT0xWOFd5Unl3VW9HU2NXazB4T2Y1QUY1djQ?oc=5",
-     "title": "Scenes of devastation after huge blast at Serbian explosives factory – in pictures"
-    },
-    {
-     "source": "The Washington Post",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFVUSmQ5QnBVc3lydG1DQ2Y5a2RjclNyU0FpLTNZb1QxQW95ZWh0aUN6Rmo4NzhFOTIzZlpmRWVyRzhEZFRmSkdkSy1tNzVsTXAxSmFmclhxVkNQVWtSS29JUGJLX1RwM2dKX1RoZlo1azZPeXFXQnlBaDYxV3E2c1FRVFdkMUpJTGt4S3duRUJVaUpwbXVfLUN1Y2Rfdw?oc=5",
-     "title": "Death toll from Serbia factory explosion rises to 13; more than 1,700 injured"
-    },
-    {
-     "source": "DW.com",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDFHV21HQjlSSzgxMGR4MTJKMGtuYlpUeTkxbUVBMU9RQWlELXFxVGZoT0ltNGJtRGVNT1lOeHJZM003aXNkd0l6U2pLb215TVNYRDJadTVaOTVoRk9mbmNINUNJcFc1ZV91VnJDdzdNcndhdXREcHBIem0zT3Vnd05Tdmx0ZF9td214Z3VZcFROaVZnWkxKeUEtbnQ3cXFJMGpn?oc=5",
-     "title": "Death toll in Serbia explosives factory blasts continues to rise"
-    }
-   ],
-   "updated": "2026-12-14T06:56:56+00:00"
   }
  ],
  "seen": {
@@ -707,8 +707,6 @@
    "0dba1b26adc6",
    "0e5754fe5a76",
    "10b93404b782",
-   "19fcbbee37c6",
-   "1a06480651d1",
    "1c77afa553db",
    "1e5bdec53a6e",
    "1e9fc6c7b611",
@@ -718,13 +716,9 @@
    "21e61c26fe18",
    "22271a1ae61c",
    "2603c8e18501",
-   "2a35a2e060a7",
-   "2b1d65221f26",
-   "2bdaaddc6063",
+   "26940af29fde",
    "2f632afca748",
    "33bd78c21e51",
-   "347f0f680865",
-   "376d8931316c",
    "37c2528f252a",
    "39373e11a28f",
    "3b693e059b89",
@@ -732,9 +726,12 @@
    "3ee3fb1c5714",
    "427fba802d48",
    "47e1e2a2fad2",
-   "4bc330dbcbc8",
+   "48fbbf802b01",
+   "52bf6ca2c8b8",
+   "53a48ac5e046",
    "574bd0d24ce0",
-   "5841b93a308a",
+   "5f6ae037c291",
+   "638102e5f22e",
    "643c5cc84047",
    "65e5a2704870",
    "66d5ff1fdccf",
@@ -744,63 +741,66 @@
    "6d9bb63cd0b4",
    "73928983df22",
    "73b7243b055d",
-   "7658d2f39ce3",
    "77acc1c8369a",
    "78e4f3283aa1",
-   "7a2e172a86e9",
    "7e53279fa6c2",
    "7ff6a2a92461",
-   "7fffa16c5a79",
    "8293a511febe",
-   "85e96d4fa056",
+   "84abd425240e",
    "898151d98faf",
    "89bece3f22d0",
    "8a1d7176f024",
    "8a85cf038248",
-   "8ede146e22f7",
-   "916e941f448e",
+   "90f642799ad2",
    "9195e18b29d3",
-   "92ef93106340",
+   "935c128688ee",
    "97b0a62908d0",
+   "98521c45e3e8",
    "98adadeffb83",
-   "9af43bfa0529",
+   "9c19b422173e",
+   "9fde970dd24e",
    "a03526efff23",
-   "a26b72d956d6",
    "a26ed518aecc",
    "a5a0516953a4",
-   "a7345a702895",
    "aa99f22bef20",
    "aad19098cda1",
-   "abf8cbcdbdf2",
+   "b068089a1993",
+   "b33eacb50799",
+   "b40e01d6052d",
    "b53a4a9a4463",
    "b7de5dbca9ea",
    "bb057db4d901",
-   "bbf765e3ab83",
    "be97e144cd23",
    "c1cbccbefc83",
    "c3bf5b46c4b2",
-   "ca91a8bdb68b",
-   "cb2b72058850",
+   "c570b2e6a3bb",
+   "c72fe391e008",
+   "cc26f17650b9",
    "cf5425a39772",
    "cfaac93199ea",
    "d0c1f8df5386",
    "d0c641252776",
    "d207b59331c4",
    "d4783fbeba92",
-   "d62d0f8aba13",
    "d9d07f4b47da",
    "db44596d1c24",
    "dd2e2de50753",
+   "df7eb9c45631",
    "e1e9f8118e53",
+   "e7abc7c5eb31",
    "ea58d98f7af6",
+   "eb120fc280fb",
    "ec4c7d4df7dc",
    "ec9f665a4db2",
+   "ef10e0e2f85c",
    "efadd42cbd1e",
    "f077c3cea61f",
    "f19f2bf592db",
    "f1a7d47ae20b",
+   "f283c0fcc3f7",
    "fa7aca35bf57",
    "fb548a9cd13e",
+   "fd5175bc18df",
    "ffc083220782"
   ],
   "gn_au": [
@@ -868,6 +868,7 @@
    "a05e19f9606f",
    "a233d22e265d",
    "a2d2eab328dd",
+   "a40da3b4b71f",
    "a5fe1d455b52",
    "a8e695d592df",
    "a9cb90cac98e",
@@ -885,7 +886,6 @@
    "c5b083aa17c1",
    "ceffcdefba56",
    "d01af906d7ab",
-   "d03b1aef6861",
    "d06fb8b7a0d1",
    "d1027c302d96",
    "d32f102b0524",
@@ -909,13 +909,14 @@
    "0c399720310f",
    "1bb4e196982e",
    "275262b3083f",
+   "39292226136d",
    "3cd930a0b9e9",
    "4858c99dbf95",
    "4ffd24234c99",
    "5d110be21ea4",
+   "66b4ce38762b",
    "6d510de558c2",
-   "6d7cfba3cabb",
-   "7be2839d2731",
+   "78f7d1e4c10d",
    "7c031b73d6f0",
    "822ba9e406bd",
    "862e7d8e0f85",
@@ -924,19 +925,19 @@
    "9c0feb5c0d5a",
    "9c129e78fdfd",
    "ab7a3973a4bc",
-   "abfd09879a93",
    "adea5a035777",
+   "b85140fa4361",
    "bb6d1db6d1e0",
    "beed325e4a1f",
-   "c3e6a3d5a7e2",
    "d02f4bb13ddb",
-   "f40e72e76503"
+   "dfd88caf1971"
   ],
   "bbc_world": [
    "029ccae4c659",
-   "1063c5db655f",
+   "060af2479c81",
    "205b695c8110",
    "2a58502ed33d",
+   "309b41b52f86",
    "3bdb2a355098",
    "4b35dddc92d3",
    "4d8d4994bfcd",
@@ -945,6 +946,7 @@
    "645b9fe0ef5f",
    "6b523d90eb9f",
    "8b00d0c0113d",
+   "95e8e3513bfd",
    "9b3776562e3e",
    "9d3aae27a893",
    "a23ede57b57a",
@@ -954,7 +956,7 @@
    "c85842f0f44b",
    "c9ddf6fa4de5",
    "e70b3b144013",
-   "ed1af532a82c"
+   "fe8e7746efa1"
   ],
   "fsanz": [
    "62500d5411e7",
@@ -1105,19 +1107,20 @@
    "1587f474dd6c",
    "15b69aa05852",
    "174483e685d9",
-   "1c5ddfd05c50",
+   "20b9acb98fe8",
    "2859cdc2d671",
    "28f818748469",
    "296173eb38f3",
    "298b302a8e3f",
    "29e61d5570d6",
    "2b1422719f39",
+   "30c3ec45a15b",
    "36d6e7e107f7",
    "37c42d74a512",
    "3ad9bf4d746d",
+   "3f46b3cc3858",
    "431f0462d231",
    "433c9c06967b",
-   "453056304be4",
    "4f884004f78a",
    "4f9ce358b8c4",
    "4f9dc6d5b3bf",
@@ -1127,10 +1130,11 @@
    "5ffdc93e1173",
    "6077753fa8ac",
    "661dfc2830f5",
-   "66c8fa7f53ba",
+   "69f0f3a40420",
    "6a9118b85b80",
    "6e08b52036f6",
    "717bb7226578",
+   "72b5b28dace3",
    "7329bdc39018",
    "74040f7479fe",
    "762bf2eed30a",
@@ -1142,6 +1146,7 @@
    "81479cb816cd",
    "84844fafca64",
    "84f5486603f1",
+   "8849ca5796ad",
    "8a18bb76242a",
    "8b375d137ef6",
    "8cda9555e154",
@@ -1151,7 +1156,6 @@
    "95678a804b5c",
    "9721ddae591d",
    "9c249bdb82c3",
-   "9e2a5584dab2",
    "a2f74da16791",
    "a93a35433910",
    "ab240e79f865",
@@ -1159,6 +1163,7 @@
    "adbd3b1f34a9",
    "b1c759d79e22",
    "b376d1c54de8",
+   "b3a307dcec88",
    "b5f0fd993ceb",
    "b69336ca14f9",
    "b87cacc8a7da",
@@ -1166,10 +1171,10 @@
    "ba2ee53d44fe",
    "bc1d1829e534",
    "bc41c5636e77",
+   "c0d09accc26d",
    "c26b775b35d6",
    "c4a3ac2008af",
    "ca8b0267eb57",
-   "cb00d6e1c73d",
    "d13762c7e5ca",
    "d1f880eedf15",
    "d3351ac43338",
@@ -1182,14 +1187,11 @@
    "e7e2db30ccd6",
    "f04cb0afd453",
    "f241c3a2a61d",
-   "f275b9c029c7",
    "f328614d4711",
    "f3bf861b1a84",
-   "f3e6d03cc7e1",
    "f505ed505f98",
    "f5116216433c",
    "f5477aa66628",
-   "f790ec194f96",
    "fa42e0f076c1",
    "fb9e135d00ec",
    "ff13bc2a68ae",
@@ -1201,6 +1203,7 @@
    "070b01b4cba6",
    "07fc4cdaeb6d",
    "0ee41191185a",
+   "0f94dc876bd3",
    "0f95aadba255",
    "101753e39009",
    "111a755d6c80",
@@ -1220,6 +1223,7 @@
    "3597de312483",
    "37d5c8a08f14",
    "3a262245cb5d",
+   "3a83acedbe11",
    "4226e34e3be9",
    "424ed6807bd2",
    "42a8e1ca0a0f",
@@ -1237,7 +1241,6 @@
    "5bf821eab90b",
    "5e629312812d",
    "5ed151071315",
-   "5fa8f0448cda",
    "642baa59faeb",
    "685018376476",
    "6a62d9782b34",
@@ -1279,7 +1282,6 @@
    "d09e6a2a26ce",
    "d104934d7521",
    "d3620b0ae5a6",
-   "d481f8acce75",
    "d6c6c9d57b75",
    "d8785acb3ef2",
    "d8a8a9423496",
