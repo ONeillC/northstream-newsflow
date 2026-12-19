@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:53:41+00:00",
+ "generated": "2026-12-19T02:20:22+00:00",
  "window_days": 7,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "group": "Critical incidents",
    "home": "https://news.google.com/",
    "ok": true,
-   "count": 24
+   "count": 20
   },
   {
    "id": "gn_au",
@@ -422,14 +422,14 @@
    "source": "The Times of Israel",
    "source_id": "gn_int",
    "group": "Critical incidents",
-   "published": "2026-12-16T05:49:54+00:00",
+   "published": "2026-12-16T05:44:00+00:00",
    "first_seen": "2026-12-16T13:35:21+00:00",
    "topics": [
     "Incidents"
    ],
    "region": "International",
    "also": [],
-   "updated": "2026-12-16T05:49:54+00:00"
+   "updated": "2026-12-16T05:44:00+00:00"
   },
   {
    "id": "ab240e79f865",
@@ -538,22 +538,17 @@
    ]
   },
   {
-   "id": "f4560b945d67",
-   "title": "Indian Coal Mine Blast Leaves One Dead With Dozens Trapped",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ2U5a1JybF9CMVFyczhja0xBNEN2Z1o3Wl8wazhMZXpqT05MOXFueWRxSEQ5WWZZUWZWZmFiMTFyUTk5NTJUT3lUcnJhR2ZKbnlRVkV4S1lyTDFmN2hzMGZnd2dWbGxIUkUwZ0x2dDNEaHk0M2dfVk1LOWtJd08wemNUOThBUlBqa2VTNlFUU0dMbjBRYkgxSzQtQlpmX29vTVotQUFBTHhsaVNrSFQ0REp3?oc=5",
-   "source": "Bloomberg",
-   "source_id": "gn_int",
+   "id": "d1027c302d96",
+   "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHQyd2hHQjNWNEZVTFpPYVlUamVWYktCc1pXbGU2Qi1Nbl9SUWZGU0ZTMVM1V21xemVEdU82UmttMHd0SlBQdjJ2OGtQbHNDU25RWHdxOFpfbS0tWUQ4TTFyZThtR2c2ZkJ6ZkZQazJINnY1dmRqZHpwZ3ZhWGV6SmF5OEMwNkNvN2VNZlhESzVxWTdIbWtxTQ?oc=5",
+   "source": "ABC News (Australia)",
+   "source_id": "gn_au",
    "group": "Critical incidents",
-   "published": "2026-12-14T06:38:00+00:00",
-   "first_seen": "2026-12-15T05:21:50+00:00",
+   "published": "2026-12-14T07:09:20+00:00",
+   "first_seen": "2026-12-19T02:20:22+00:00",
    "topics": [],
    "region": "International",
    "also": [
-    {
-     "source": "ABC News (Australia)",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHQyd2hHQjNWNEZVTFpPYVlUamVWYktCc1pXbGU2Qi1Nbl9SUWZGU0ZTMVM1V21xemVEdU82UmttMHd0SlBQdjJ2OGtQbHNDU25RWHdxOFpfbS0tWUQ4TTFyZThtR2c2ZkJ6ZkZQazJINnY1dmRqZHpwZ3ZhWGV6SmF5OEMwNkNvN2VNZlhESzVxWTdIbWtxTQ?oc=5",
-     "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers"
-    },
     {
      "source": "The Independent",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDRObVVhUFFONVJSR2Zld3VoU1daRU03b0Z5d0FqYXpaOXdYbWdLR3NSRGFiS3BkUXV0dmJnSV9xamc5WEFPd2xKbFNlQWJ3bkVKMVBfSV9MeUlVVTFNb0dwcHp4OFo4TWtQNnJvVm80YUh5eG8yeTk3X3ZmSHY3VXFaX2steHRBblNNNnpRU1ppQ2pJcW01V3QtWVUzdTNsVkVF?oc=5",
@@ -573,6 +568,11 @@
      "source": "Reuters",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5",
      "title": "India mine blast kills 36, prospects dim for about two dozen trapped miners"
+    },
+    {
+     "source": "The Straits Times",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLUpoVXo4a0JtaU9Eek1QWncwa0RLc2hsd2M5MFNfWDllRWxROHIwU1IxS0puWkRJcWQ5aGt1YWMyVjhjb1RHYmNsZGt0RVE1Nl8yZ3RmbWd0SUEwRi1la19Va1JVSFhQSUZhcjQ4b3YyNHpPTjBWdklCVWhwcm54bmVBZGRDTkdyclVyQVRQSTFWRWxpbEZsR3o2bnZESFREUEN0WWpLMENRcEo2YzlxOHlGN2d6UnhXaTl4cnhsbV9WQQ?oc=5",
+     "title": "India coal mine blast kills 42, few hopes left for trapped workers"
     }
    ],
    "updated": "2026-12-18T21:03:32+00:00"
@@ -670,14 +670,14 @@
    ]
   },
   {
-   "id": "4f177aaa45e4",
+   "id": "8d91c86132cc",
    "title": "Licensable picture: 700 injured in Serbian explosives factory blast",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWUVUZHVubEx4T28teUdzWVJKeEZDVVBDanlxd21mSXE4UFIxTmFwTGZ4NlpmaEh5V01hNXMxSFBjZ3ZJSzZuaVZHYXd2aGFyOVVfX3l4dnNNWlZjcDJDaElSVUZZdUV4b1o5WU9lRWx6a3JtM2llRzlmUWtVMElKdnpfRWUtbVFKSThlTzAteUhkT1ZfNWU1QVNuMWVqeXlEYnpjTEVRM2k5SlRvYjJtdURIR2VObU00eURXZDFJMDNsOWJ0VU5IOU45a1dEY1RMd0J4TDZLU04tWVE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV3Jha19CVGs5Nk9USmlEX1hOblFwU0hFMkxDMEhhbmozM3Z0cHpKWmJ3TlRvQXo4YlNZaUJiVmphcUdaSDJfYncyUUpQcTVGekVwamFfVlI4ckZsSFJGSGFOcE54RGNPbHJqVGctVDhQa0Rmc2JobWw5Q3JWVE5PZy01eV9zc1ozS2tWeVAtbW16YnJOb2Q1YXg5T3Z2UlhZSldxTkdycHpVZmo1cEhSdHpQMFZzVnRSOEJpcTZJT2dVYmNBeEEwRkJkVHZCVmRBeVJMTHFjZUdIbzQ?oc=5",
    "source": "Reuters Connect",
    "source_id": "gn_int",
    "group": "Critical incidents",
    "published": "2026-12-12T06:58:00+00:00",
-   "first_seen": "2026-12-18T19:02:21+00:00",
+   "first_seen": "2026-12-19T02:20:22+00:00",
    "topics": [],
    "region": "International",
    "also": [
@@ -687,22 +687,12 @@
      "title": "Scenes of devastation after huge blast at Serbian explosives factory – in pictures"
     },
     {
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOVJNUXNwWXk0UlZQTUdmb0lDNVdha2gyU2dFeXpjNWxNb29RU3RaVEwydmdhb1FfbTdRaUgybmx1Y2VwM0dEdUVpanhIdE1GaHFkaWhqdDhhaG8tZkRSdW1BZHZtYkZKcTVkaUVwOHY1Sm51SVRzeFN5RmlvMVp0UWtncEM4Yjc4WDNPMUdndDUwRkxrYVFEbUtvMVVkbkJTQWw5UDFZSjVYdkZx0gGyAUFVX3lxTE4zUGRlMFJDZzVSU0k4TUdLbjEtSnNjdllMaFpQWXVNTzd0WU5vb1Q5OWN0YUxKam04TDh1Z0N3V3Z4bG9WSjV3dkhBdk9Qek9zU0Voc0J6X3pUYUtoRHRyR1RLOUpHZ2FnMnlEb21LM19LYmxMWUdQbHMxZ1lCUDA1MG54Ump2RU80TkNoME42VXNKbFIwWThxVllObkJUOGdfN2xuOHd2WkNEUzBTYXVPanc?oc=5",
-     "title": "14 dead, over 1,700 injured in blast at Serbian explosives factory"
-    },
-    {
      "source": "The Washington Post",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFVUSmQ5QnBVc3lydG1DQ2Y5a2RjclNyU0FpLTNZb1QxQW95ZWh0aUN6Rmo4NzhFOTIzZlpmRWVyRzhEZFRmSkdkSy1tNzVsTXAxSmFmclhxVkNQVWtSS29JUGJLX1RwM2dKX1RoZlo1azZPeXFXQnlBaDYxV3E2c1FRVFdkMUpJTGt4S3duRUJVaUpwbXVfLUN1Y2Rfdw?oc=5",
      "title": "Death toll from Serbia factory explosion rises to 13; more than 1,700 injured"
-    },
-    {
-     "source": "DW.com",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDFHV21HQjlSSzgxMGR4MTJKMGtuYlpUeTkxbUVBMU9RQWlELXFxVGZoT0ltNGJtRGVNT1lOeHJZM003aXNkd0l6U2pLb215TVNYRDJadTVaOTVoRk9mbmNINUNJcFc1ZV91VnJDdzdNcndhdXREcHBIem0zT3Vnd05Tdmx0ZF9td214Z3VZcFROaVZnWkxKeUEtbnQ3cXFJMGpn?oc=5",
-     "title": "Death toll in Serbia explosives factory blasts continues to rise"
     }
    ],
-   "updated": "2026-12-14T06:56:56+00:00"
+   "updated": "2026-12-13T23:45:00+00:00"
   }
  ],
  "seen": {
@@ -729,7 +719,6 @@
    "33bd78c21e51",
    "347f0f680865",
    "34b0173126c8",
-   "376d8931316c",
    "39373e11a28f",
    "3b693e059b89",
    "3c6dfd88cee7",
@@ -739,16 +728,14 @@
    "47e1e2a2fad2",
    "482bce131d14",
    "48fbbf802b01",
-   "4f177aaa45e4",
    "574bd0d24ce0",
-   "5f6ae037c291",
+   "638102e5f22e",
    "643c5cc84047",
    "65e5a2704870",
    "66d5ff1fdccf",
    "695971d5c4de",
    "6a4df1707202",
    "6a77b0a84cba",
-   "6bbfac2b32c8",
    "6c9d63acf131",
    "6d9bb63cd0b4",
    "73928983df22",
@@ -758,10 +745,12 @@
    "7e53279fa6c2",
    "7ff6a2a92461",
    "7fffa16c5a79",
+   "8293a511febe",
    "898151d98faf",
    "89bece3f22d0",
    "8a1d7176f024",
    "8a85cf038248",
+   "8d91c86132cc",
    "8ede146e22f7",
    "9195e18b29d3",
    "97b0a62908d0",
@@ -775,7 +764,8 @@
    "a5a0516953a4",
    "a7345a702895",
    "aa99f22bef20",
-   "ac56c9eb2bee",
+   "aad19098cda1",
+   "abf8cbcdbdf2",
    "b3ea8ae83f93",
    "b53a4a9a4463",
    "b7de5dbca9ea",
@@ -783,7 +773,7 @@
    "be97e144cd23",
    "c1cbccbefc83",
    "c570b2e6a3bb",
-   "cb2b72058850",
+   "c9425452d4c4",
    "cf5425a39772",
    "cfaac93199ea",
    "d0c1f8df5386",
@@ -799,11 +789,11 @@
    "ea58d98f7af6",
    "ec4c7d4df7dc",
    "ec9f665a4db2",
+   "eef9b5b7d105",
    "efadd42cbd1e",
    "f077c3cea61f",
    "f19f2bf592db",
    "f1a7d47ae20b",
-   "f4560b945d67",
    "fa7aca35bf57",
    "fb548a9cd13e",
    "ffc083220782"
@@ -814,7 +804,9 @@
    "09cd979a5126",
    "0a39bd9a691a",
    "0c6bd65a1384",
+   "0cd31029aa11",
    "0dbf70a39c52",
+   "0e606485435e",
    "108dd7fec640",
    "1193a44b3df0",
    "128838331b93",
@@ -824,7 +816,8 @@
    "190c5676db7c",
    "1bf6b3f7d67c",
    "1ee850366df9",
-   "227049ce3ecf",
+   "21bcbaa736d4",
+   "2f56fbf6fd95",
    "34a088c4645f",
    "3686cf665fca",
    "3886976c4e78",
@@ -841,7 +834,6 @@
    "5fab77cdde99",
    "6079dd6c4c49",
    "62da8fa8c2d6",
-   "6734a50e854c",
    "69bb8be1cfa0",
    "6deca9f3058b",
    "754c9ed16d44",
@@ -849,7 +841,6 @@
    "76af15d6286f",
    "77c63e1e236b",
    "77cd3405a37a",
-   "7811e1268eeb",
    "7c0b770e3177",
    "7ef0240147f6",
    "8092da155354",
@@ -860,7 +851,6 @@
    "8b37ddfb8934",
    "8b7187cec1bb",
    "95d1abca5fef",
-   "9a1f3e8be950",
    "9a27f7e2b233",
    "a05e19f9606f",
    "a233d22e265d",
@@ -889,11 +879,11 @@
    "d01af906d7ab",
    "d06fb8b7a0d1",
    "d1027c302d96",
-   "d32f102b0524",
    "d75cc0565d9b",
    "d9382b4e4bc6",
    "dcbcec84d104",
    "deea68e35ca8",
+   "e25abad5a88f",
    "e27c70b86cfd",
    "e50b70f9abb6",
    "e635bbb97eff",
@@ -911,52 +901,52 @@
    "ff0e8dd7a1b8"
   ],
   "abc_au": [
-   "03e6d70524e7",
-   "2821fc6091ed",
+   "1bb4e196982e",
+   "2333527b8952",
+   "275262b3083f",
    "3a0bd183a6e3",
+   "3cd930a0b9e9",
    "3e22a16e4c6f",
    "438dcd4d299c",
+   "4ffd24234c99",
    "552d683a01fa",
-   "647e598d8bfd",
    "6caf758237ae",
-   "6ffec85f05fe",
+   "6d7cfba3cabb",
    "71aa832b7e02",
    "7649f788d660",
-   "83befae5a9d5",
-   "844adaa367dc",
+   "7be2839d2731",
    "8525975863c8",
+   "932a7d615983",
    "964f01643c8d",
-   "9fa4b335b8b6",
-   "a2cda161ec50",
-   "ac524a3327f8",
-   "aee5f274d011",
-   "af995deb3f4a",
-   "c72bfe61ae26",
-   "e1264bdd67fa",
+   "ab7a3973a4bc",
+   "abfd09879a93",
+   "bb6d1db6d1e0",
+   "c3e6a3d5a7e2",
+   "e50a8bdc2d99",
    "ed2959e9f0a8",
-   "f57290400c2a",
+   "f40e72e76503",
    "fdafb1dc064f"
   ],
   "bbc_world": [
    "029ccae4c659",
    "03c63dd3fbdc",
-   "052280b27011",
    "1063c5db655f",
    "205b695c8110",
    "2982307fec00",
+   "3bdb2a355098",
    "4b35dddc92d3",
+   "4d8d4994bfcd",
+   "5235b0ec7e22",
    "52bd824d3c89",
    "54358e75fde0",
    "645b9fe0ef5f",
    "6b523d90eb9f",
-   "808f45b522c0",
    "8b00d0c0113d",
-   "96bff36a4352",
    "9b3776562e3e",
    "9d3aae27a893",
    "a23ede57b57a",
-   "b5b4a1442e6f",
-   "bb8d46d14fcb",
+   "c063edf98118",
+   "c85842f0f44b",
    "cdce1ee2cb7d",
    "e70b3b144013",
    "ed1af532a82c"
