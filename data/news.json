@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:21:56+00:00",
+ "generated": "2026-12-26T07:27:35+00:00",
  "window_days": 7,
  "sources": [
   {
@@ -7,16 +7,18 @@
    "name": "Major news outlets, international (via Google News)",
    "group": "Critical incidents",
    "home": "https://news.google.com/",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "count": 2,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "gn_au",
    "name": "Major news outlets, Australia (via Google News)",
    "group": "Critical incidents",
    "home": "https://news.google.com/",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "id": "abc_au",
@@ -378,7 +380,7 @@
      "title": "At least 8 dead, several feared trapped after explosion at illegal rat-hole coal mine in Meghalaya"
     }
    ],
-   "updated": "2026-12-25T19:38:00+00:00"
+   "updated": "2026-12-24T11:58:00+00:00"
   },
   {
    "id": "5583ad40fcc7",
@@ -977,46 +979,45 @@
   ],
   "abc_au": [
    "002352aff7d0",
+   "08100fe3f1a9",
    "096a1347b896",
-   "0ccba74f8ceb",
-   "0f5966ed0e94",
+   "0fbf08ef14b5",
+   "12276cfbc746",
+   "3068dcb6618c",
    "3292d0f21240",
-   "43f34a38aded",
-   "46cf7fb287f9",
+   "3ff0fcfba3e5",
    "477e15c2b707",
-   "4f88c470c00f",
+   "509eff205f3c",
+   "5a3330f33d42",
    "5aeb14953741",
-   "5de5728ec4e2",
    "635f290019a2",
-   "6a49e788ed4c",
+   "6a1ec59f65c5",
    "6d0de626ee77",
-   "725ace4b48eb",
-   "7e3b311a4134",
-   "987bcda3ad65",
-   "aa3d2dbab01d",
+   "75ca91a7bbfe",
+   "7daab49f9c9d",
+   "827bcfbf48cc",
+   "828ee5fbb604",
+   "9f97749a3766",
+   "abf61cdc7697",
    "ce2875da8864",
-   "d52addae9162",
    "de4f3d7d2da4",
-   "e148c0e32383",
    "ed7088f2c6b0",
-   "f04b4653e517",
-   "f671cc551758"
+   "f04b4653e517"
   ],
   "bbc_world": [
-   "0906188ab5b1",
-   "09f9db993007",
+   "08b269ed200c",
    "151b67d0e904",
    "1cd44f4be2bc",
-   "1d21dfdbfde2",
+   "22a9bda61c38",
    "2bbc65165110",
    "2c431359f3d0",
    "387062d5072c",
    "3ad1057cf2f7",
+   "435a1d15215f",
    "47ac43ffc1d9",
    "6759dfd7519b",
    "6cc525514830",
    "7051d7c7db96",
-   "7cde4d9b86b6",
    "90aff02431b9",
    "931b582cb4d3",
    "95a6ef938012",
@@ -1025,7 +1026,9 @@
    "cb09c09c5035",
    "d2da98797a11",
    "d915091996cb",
-   "e77713ca8bc1"
+   "dc430bd9f5f5",
+   "f56981a5a242",
+   "f8ff97e1807b"
   ],
   "fsanz": [
    "12f466c5f22b",
