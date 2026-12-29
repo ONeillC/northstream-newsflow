@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:43:14+00:00",
+ "generated": "2026-12-29T21:21:18+00:00",
  "window_days": 7,
  "sources": [
   {
@@ -8,7 +8,7 @@
    "group": "Critical incidents",
    "home": "https://news.google.com/",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "gn_au",
@@ -80,7 +80,7 @@
    "group": "Research",
    "home": "https://www.sciencedirect.com/journal/journal-of-hazardous-materials",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "watres",
@@ -88,7 +88,7 @@
    "group": "Research",
    "home": "https://www.sciencedirect.com/journal/water-research",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "envpol",
@@ -96,7 +96,7 @@
    "group": "Research",
    "home": "https://www.sciencedirect.com/journal/environmental-pollution",
    "ok": true,
-   "count": 16
+   "count": 11
   },
   {
    "id": "stoten",
@@ -393,6 +393,26 @@
    ]
   },
   {
+   "id": "6a2b12ab9aef",
+   "title": "At least 5 killed in coal mine blast in India, local media reports",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZEtXUThtNVlnZTJsa3RZb19icFBJT24yRHlrSVF2Sk1GNURQYXdOd0N4dmpFeVdTZWNGRUprWVQ5QXRUdGxrN2NLR3hkV1l4b1c0WFQzTWFBaXl2S1lBQ19IMVZQRFIyTzBQYzRHSFJ5TlczZTI3YTRESVI2ZTIyY3dreThQeWJScWVyNEEyVTk2MU9KemtmUlRuLU90ZXgtUkxSZUJHd0ZLalNVM21zeXdjZkhkM0pjMGdJYjh4UldlWTJpLUZvYUp5QmZ5aURoX3lZQmJ1THFodw?oc=5",
+   "source": "The Australian",
+   "source_id": "gn_int",
+   "group": "Critical incidents",
+   "published": "2026-12-26T06:19:24+00:00",
+   "first_seen": "2026-12-29T21:21:18+00:00",
+   "topics": [],
+   "region": "International",
+   "also": [
+    {
+     "source": "CNA",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaW1XcnM0VjE5aHduYXpiY0NoN09peDk4YmpUa1lRMk9tcTZDQnBxVURUM0JuT2EyTk13YmQxQktxQU9xUGlHOXFReXg0c2hNUnJILVB5LS1NQW9UREFUYmtNQTZQbGU5RzJ0d0pmODY4MUl1cG9xQmRYS0QzVm5rZENIMC1XS1N5SDd1MDdTcFFKdEt5aWNwcVZVaXFRMmJrZHlMUko0cVdOOGF5ZWlNVFpMT0NEa3FBMzgtYWZQOHE?oc=5",
+     "title": "India mine blast: At least 8 reportedly killed in coal mine in country's northeast"
+    }
+   ],
+   "updated": "2026-12-26T12:30:17+00:00"
+  },
+  {
    "id": "996f91f92cfe",
    "title": "Nationwide human biomonitoring of 28 per- and polyfluoroalkyl substances in blood serum from the general population of the Netherlands",
    "link": "https://www.sciencedirect.com/science/article/pii/S0160412026006422?dgcid=rss_sd_all",
@@ -404,29 +424,6 @@
    "topics": [
     "PFAS"
    ]
-  },
-  {
-   "id": "b007e08f83cd",
-   "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
-   "source": "Reuters",
-   "source_id": "gn_int",
-   "group": "Critical incidents",
-   "published": "2026-12-25T16:29:57+00:00",
-   "first_seen": "2026-12-28T11:54:04+00:00",
-   "topics": [
-    "Workplace safety",
-    "Incidents"
-   ],
-   "region": "International",
-   "also": [
-    {
-     "source": "CNA",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaW1XcnM0VjE5aHduYXpiY0NoN09peDk4YmpUa1lRMk9tcTZDQnBxVURUM0JuT2EyTk13YmQxQktxQU9xUGlHOXFReXg0c2hNUnJILVB5LS1NQW9UREFUYmtNQTZQbGU5RzJ0d0pmODY4MUl1cG9xQmRYS0QzVm5rZENIMC1XS1N5SDd1MDdTcFFKdEt5aWNwcVZVaXFRMmJrZHlMUko0cVdOOGF5ZWlNVFpMT0NEa3FBMzgtYWZQOHE?oc=5",
-     "title": "India mine blast: At least 8 reportedly killed in coal mine in country's northeast"
-    }
-   ],
-   "updated": "2026-12-26T12:30:17+00:00"
   },
   {
    "id": "147e0dc550b3",
@@ -714,110 +711,21 @@
    "topics": [
     "Assessments"
    ]
-  },
-  {
-   "id": "5115438f9315",
-   "title": "Size-dependent effects of polyethylene micro- and nanoplastics on antibiotic resistome dissemination during anaerobic sludge digestion",
-   "link": "https://www.sciencedirect.com/science/article/pii/S0304389426035272?dgcid=rss_sd_all",
-   "source": "Journal of Hazardous Materials",
-   "source_id": "jhazmat",
-   "group": "Research",
-   "published": null,
-   "first_seen": "2026-12-22T16:58:13+00:00",
-   "topics": [
-    "Plastics"
-   ]
-  },
-  {
-   "id": "7187fea12363",
-   "title": "Spatial organization processes of emerging contaminant assemblages across hierarchical agricultural ditch-river networks in China during the growing season",
-   "link": "https://www.sciencedirect.com/science/article/pii/S0043135426022475?dgcid=rss_sd_all",
-   "source": "Water Research",
-   "source_id": "watres",
-   "group": "Research",
-   "published": null,
-   "first_seen": "2026-12-22T16:58:13+00:00",
-   "topics": []
-  },
-  {
-   "id": "3787736dc0c4",
-   "title": "Temporal and spatial variability of per- and polyfluoroalkyl substances (PFAS) in otters ( Lutra lutra ) from Sweden",
-   "link": "https://www.sciencedirect.com/science/article/pii/S0269749126017884?dgcid=rss_sd_all",
-   "source": "Environmental Pollution",
-   "source_id": "envpol",
-   "group": "Research",
-   "published": null,
-   "first_seen": "2026-12-22T16:58:13+00:00",
-   "topics": [
-    "PFAS"
-   ]
-  },
-  {
-   "id": "3672c5038ba1",
-   "title": "From Laboratory Isotherms to Rivers: Machine Learning Prediction of Copper Adsorption on Microplastics, Field Scaling and LLM-Assisted Explanation",
-   "link": "https://www.sciencedirect.com/science/article/pii/S026974912602141X?dgcid=rss_sd_all",
-   "source": "Environmental Pollution",
-   "source_id": "envpol",
-   "group": "Research",
-   "published": null,
-   "first_seen": "2026-12-22T16:58:13+00:00",
-   "topics": [
-    "Plastics"
-   ]
-  },
-  {
-   "id": "79bc19781df8",
-   "title": "Tire-Derived Antioxidant 6PPD Alters Mitochondrial Energy–Redox Homeostasis and Induces Multi-Tissue Injury in the Asian Clam Corbicula fluminea",
-   "link": "https://www.sciencedirect.com/science/article/pii/S0269749126021597?dgcid=rss_sd_all",
-   "source": "Environmental Pollution",
-   "source_id": "envpol",
-   "group": "Research",
-   "published": null,
-   "first_seen": "2026-12-22T16:58:13+00:00",
-   "topics": [
-    "Plastics"
-   ]
-  },
-  {
-   "id": "8b12aafb0dad",
-   "title": "Co-Occurrence of Polycyclic Aromatic Hydrocarbons and Organophosphate Esters in Hanjiang River Estuary Sediments: Joint Control of Sources and Physicochemical Properties",
-   "link": "https://www.sciencedirect.com/science/article/pii/S0269749126021421?dgcid=rss_sd_all",
-   "source": "Environmental Pollution",
-   "source_id": "envpol",
-   "group": "Research",
-   "published": null,
-   "first_seen": "2026-12-22T16:58:13+00:00",
-   "topics": []
-  },
-  {
-   "id": "9a5e5a511569",
-   "title": "Aging Alters Surface Physicochemical Properties of Biofilms Colonizing Soil Microplastics",
-   "link": "https://www.sciencedirect.com/science/article/pii/S0269749126021470?dgcid=rss_sd_all",
-   "source": "Environmental Pollution",
-   "source_id": "envpol",
-   "group": "Research",
-   "published": null,
-   "first_seen": "2026-12-22T16:58:13+00:00",
-   "topics": [
-    "Plastics"
-   ]
   }
  ],
  "seen": {
   "gn_int": [
    "0340a2d02435",
    "075f0d62794b",
-   "07e41f66bcaa",
    "0b1e4d866ba4",
-   "0d9d4cb0915c",
-   "0fc59b94fb87",
    "10b93404b782",
-   "18131414513a",
+   "16980241b4ae",
    "19b7a287eaba",
+   "1bf0f3a200c5",
+   "1c77afa553db",
    "1d3c83277876",
    "1e5bdec53a6e",
    "1f08ae75ec54",
-   "25c9b91ead37",
    "2603c8e18501",
    "2bdaaddc6063",
    "2f20dc5d4ed9",
@@ -827,20 +735,22 @@
    "45f93be3e8de",
    "47e1e2a2fad2",
    "480dc8444db2",
-   "493228a51527",
+   "4cc51b6d93a9",
+   "583f4aa5e437",
    "5f6ae037c291",
    "5fcffa5138b0",
-   "60a4c54e859e",
    "60d1c9e25e58",
    "623ef931f88c",
    "62d46d864c0f",
    "638102e5f22e",
    "639d7e1b6ce6",
-   "643c5cc84047",
    "65e5a2704870",
+   "6a1410ce31be",
+   "6a2b12ab9aef",
    "6d9bb63cd0b4",
    "77381d68a99c",
    "777d32e9bbe9",
+   "77acc1c8369a",
    "78e4f3283aa1",
    "79c4de7421ba",
    "7b413fd0bed5",
@@ -850,13 +760,11 @@
    "8659e13b8538",
    "86dba5a22b64",
    "8a1d7176f024",
-   "8a4af4b688ca",
    "8a85cf038248",
    "8b9d26dd2422",
-   "8cdc219653de",
    "917e0dfcc3b7",
    "9c0181c56dc5",
-   "9c46ec4dc909",
+   "9e08010013fb",
    "9ed771106151",
    "9fae195e55c9",
    "a03526efff23",
@@ -864,42 +772,44 @@
    "a18109531ef3",
    "a26ed518aecc",
    "a3c5e15cf2d6",
-   "a401a8e3fd59",
+   "a617ba9f66d7",
    "a6caf4b3b9ad",
    "a7345a702895",
    "a77eac242088",
-   "aa99f22bef20",
    "aad19098cda1",
    "ae7adb8a8fa1",
-   "af44fea30cf5",
    "afd8e2f38869",
-   "b007e08f83cd",
    "b1b1ba11131b",
    "b1bd52111984",
-   "b5c646dc1217",
+   "b5094174da8a",
    "b7de5dbca9ea",
    "b8d9a4d8ff91",
    "be97e144cd23",
    "c02d4967052e",
    "c0bac9d295d3",
+   "c0c99aec6bbc",
    "c4c06c748ea0",
+   "c570b2e6a3bb",
    "c615292f5f2c",
    "c6c2d352844a",
+   "c71afb58e35c",
+   "c75236b13440",
    "c932574ee63c",
    "cd28520a48cd",
    "cdc3e729cf19",
    "d0c1f8df5386",
    "d207b59331c4",
    "d4783fbeba92",
+   "d540c56c5462",
    "d5917032aeed",
-   "d5b0f37de97e",
    "da21ffdd65fe",
-   "dac4839ab380",
+   "db4dc2e2b46a",
    "e0fb7d51c7b7",
-   "ec4c7d4df7dc",
+   "eeee91efb6ab",
    "ef656a771eae",
    "ef8aa8abf2a7",
    "efadd42cbd1e",
+   "f1a7d47ae20b",
    "f4723634a91a",
    "f9033f3c379e",
    "fb548a9cd13e",
@@ -907,6 +817,7 @@
    "ffc083220782"
   ],
   "gn_au": [
+   "00b782e8b4ff",
    "04985148db1e",
    "0662e6076691",
    "09cd979a5126",
@@ -921,16 +832,15 @@
    "17e8b3481d8a",
    "1809df365309",
    "190c5676db7c",
+   "1a3180932c1d",
    "1bf6b3f7d67c",
    "1fe2ccecc347",
-   "214a6dd57aca",
    "226014fc0a2f",
    "23626a46dee0",
    "33fc2999cf13",
    "34a088c4645f",
    "3686cf665fca",
    "37f915f20dad",
-   "3886976c4e78",
    "3988e7d8fd5d",
    "3c1bab99b54f",
    "3c435a21a46e",
@@ -943,6 +853,7 @@
    "4d9b49ed2b80",
    "57cdf89b6e49",
    "596c23639cb9",
+   "5fab77cdde99",
    "5fb399afce4e",
    "6079dd6c4c49",
    "62de16326654",
@@ -951,6 +862,7 @@
    "65de8e6ffbcb",
    "6734a50e854c",
    "69bb8be1cfa0",
+   "6b33b8bf62a6",
    "6d563bfab4e2",
    "6deca9f3058b",
    "701e602f1738",
@@ -962,7 +874,6 @@
    "876e53a6f25a",
    "885cb623ee7f",
    "8b7187cec1bb",
-   "8e1261bf50f3",
    "8ec685b8302c",
    "934081020a7a",
    "9a1f3e8be950",
@@ -970,10 +881,10 @@
    "9c419932828f",
    "a05e19f9606f",
    "a233d22e265d",
+   "a40da3b4b71f",
    "a59d6092dfe1",
    "a5fe1d455b52",
    "a8e695d592df",
-   "a94902c11989",
    "a9cb90cac98e",
    "aafefa6cffe1",
    "abae55508396",
@@ -998,7 +909,6 @@
    "ed0043c0b639",
    "f015003c7d9e",
    "f1fbf5e7b978",
-   "f2539bcc08aa",
    "f2cfac4a2b7a",
    "f3860f138131",
    "f4c4f015e041",
@@ -1009,57 +919,60 @@
    "ff0e8dd7a1b8"
   ],
   "abc_au": [
-   "183e90bbcd7c",
-   "1bf6e002c1cd",
-   "250e833a4af2",
-   "25cfeea2494e",
-   "265341d2c1b3",
-   "2f62a0bdcff2",
-   "42b7b4e61f58",
-   "4794226d3338",
-   "4fb6b227b1d7",
-   "55cac0a3bef9",
-   "693e044c298a",
-   "6965fa26f893",
-   "6e976a22533c",
-   "70adcbbe60ab",
-   "71d90e1f2a33",
-   "7554402d1726",
-   "7f4d22b4cb78",
-   "9703b57604b5",
-   "a49003d2e9a7",
-   "d1903d952676",
-   "d32573c9fd8a",
-   "f083b9c03752",
-   "f16a3c66523a",
-   "f702dc526f7b",
-   "fa64b6f042c6"
+   "0517d59a8f7c",
+   "06f2d2376259",
+   "10c7304498a6",
+   "26eeafd3d589",
+   "2a2e89167590",
+   "3077d1102bed",
+   "32912930557c",
+   "4b3f03c42943",
+   "5a28c2edabd6",
+   "5b791a7f2447",
+   "734d373db916",
+   "74a6db14fa00",
+   "78c8fb777ab9",
+   "85bcf405667c",
+   "87db84f6c217",
+   "907821b26fac",
+   "a15269f5d0ed",
+   "abaef0a13e09",
+   "daba4fb35202",
+   "db8d69bd49bb",
+   "e32af0090b35",
+   "f1706c261173",
+   "f5695b4ee223",
+   "f59547148d29",
+   "fefba7cc0258"
   ],
   "bbc_world": [
    "0acab085b340",
    "1829b34c4596",
+   "2a081269bacb",
    "2ed07183df61",
+   "2f7cddca6751",
    "3070628baf5d",
-   "4114709380bb",
    "42f8f8bd74be",
    "4a29f4e016f5",
+   "4bd7ddb8203d",
    "592a876d217e",
    "5c6b9a518d35",
-   "72884ff634cf",
    "7322b2ed1ed2",
+   "756cde0521af",
    "7817a304305e",
+   "7928b3009395",
+   "7d0ec30e46aa",
    "82f150fbbb5c",
-   "87fe20564699",
+   "84a65a7c2057",
    "8904df593fad",
    "9383efc3b846",
-   "99a5ef835d02",
    "9f92ca6717ab",
    "bcbb1d68a02b",
-   "c107fe9fb041",
    "c4793b052bb9",
+   "c72e6f27d754",
    "e3bdc3359e01",
-   "f163061b81bb",
    "f904532cbb48",
+   "fbc6b139c510",
    "fed2cf525723"
   ],
   "fsanz": [
@@ -1333,8 +1246,6 @@
    "0f5199064b49",
    "0f94dc876bd3",
    "101753e39009",
-   "111a755d6c80",
-   "12d81406e603",
    "13de836e2cd4",
    "19cf71108320",
    "1c70acc26ff5",
@@ -1386,11 +1297,14 @@
    "98905587f07c",
    "99e6d5cb7425",
    "9d3156b42ec7",
+   "a26106713742",
    "a90348ac12ea",
+   "abb2884f1447",
    "ac163e7051e4",
    "ad6a4612cb41",
    "b1dffcafc389",
    "b3438a272b40",
+   "b4f1bcad61bf",
    "b582cbf9edc8",
    "b592b464b1f9",
    "b6428636b581",
@@ -1423,7 +1337,6 @@
    "ee5b95a74ae3",
    "f03dd41360f8",
    "f2e5c5b2767a",
-   "f4cb74e15f4e",
    "f8582b9df8e0",
    "ff48ad7355ad"
   ],
@@ -1533,6 +1446,7 @@
    "1df2263ce489",
    "1f6ad12d69da",
    "1fc304220ff9",
+   "2591c5172c60",
    "25c51cd98dc3",
    "296dedda0d52",
    "2a12e12bc650",
@@ -1549,6 +1463,7 @@
    "5cffbed2d7ec",
    "5f414efd6b5e",
    "65655547aa20",
+   "66899d8fc696",
    "7197e9d9b487",
    "7aca5134522c",
    "7daddf7fbba6",
@@ -1562,7 +1477,8 @@
    "e45dc9f2c723",
    "ea6fca2f0071",
    "eb50c0ebd5d5",
-   "f41792303c85"
+   "f41792303c85",
+   "fd143e6c67a1"
   ]
  }
 }
